@@ -1,0 +1,143 @@
+13:08:12:434 -> NDT Player3 | distance=2247 mm | quality=0 (experimental)
+13:08:12:532 -> TARGET Player3 | LEGACY RSSI=-77 dBm | VERY_FAR | legacy=14686 periodic=0 | sync=0
+13:08:13:542 -> TARGET Player3 | LEGACY RSSI=-72 dBm | FAR | legacy=14692 periodic=0 | sync=0
+13:08:14:369 -> NDT Player3 | distance=214 mm | quality=0 (experimental)
+13:08:14:568 -> TARGET Player3 | LEGACY RSSI=-73 dBm | FAR | legacy=14696 periodic=0 | sync=0
+13:08:15:576 -> TARGET Player3 | LEGACY RSSI=-77 dBm | VERY_FAR | legacy=14701 periodic=0 | sync=0
+13:08:16:592 -> TARGET Player3 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=14707 periodic=0 | sync=0
+13:08:17:410 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:08:17:609 -> TARGET Player3 | LEGACY RSSI=-72 dBm | FAR | legacy=14713 periodic=0 | sync=0
+13:08:17:768 -> NDT Player3 | distance=286 mm | quality=0 (experimental)
+13:08:18:010 -> NDT Player3 | distance=46 mm | quality=0 (experimental)
+13:08:18:384 -> NDT initiator request refused for Player3: -16
+13:08:18:623 -> TARGET Player3 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=14717 periodic=0 | sync=0
+13:08:19:633 -> TARGET Player3 | LEGACY RSSI=-80 dBm | VERY_FAR | legacy=14720 periodic=0 | sync=0
+13:08:20:428 -> NDT Player3 | distance=46 mm | quality=0 (experimental)
+13:08:20:647 -> TARGET Player3 | LEGACY RSSI=-74 dBm | FAR | legacy=14726 periodic=0 | sync=0
+13:08:20:910 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:08:21:470 -> NDT Player3 | distance=34 mm | quality=0 (experimental)
+13:08:21:606 -> NDT Player3 | distance=293 mm | quality=0 (experimental)
+13:08:21:674 -> TARGET Player3 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=14730 periodic=0 | sync=0
+13:08:22:170 -> NDT Player3 | distance=3154 mm | quality=0 (experimental)
+13:08:22:692 -> TARGET Player3 | LEGACY RSSI=-78 dBm | VERY_FAR | legacy=14734 periodic=0 | sync=0
+13:08:23:703 -> TARGET Player3 | LEGACY RSSI=-73 dBm | FAR | legacy=14738 periodic=0 | sync=0
+13:08:24:716 -> TARGET Player3 | LEGACY RSSI=-73 dBm | FAR | legacy=14742 periodic=0 | sync=0
+13:08:25:726 -> TARGET Player3 | LEGACY RSSI=-74 dBm | FAR | legacy=14747 periodic=0 | sync=0
+13:08:25:873 -> NDT Player3 | distance=101 mm | quality=0 (experimental)
+13:08:26:721 -> NDT Player3 | distance=391 mm | quality=0 (experimental)
+13:08:26:749 -> TARGET Player3 | LEGACY RSSI=-72 dBm | FAR | legacy=14748 periodic=0 | sync=0
+13:08:27:775 -> TARGET Player3 | LEGACY RSSI=-71 dBm | FAR | legacy=14749 periodic=0 | sync=0
+13:08:28:784 -> TARGET Player3 | LEGACY RSSI=-72 dBm | FAR | legacy=14754 periodic=0 | sync=0
+13:08:29:106 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:08:29:691 -> NDT Player3 | distance=388 mm | quality=0 (experimental)
+13:08:29:800 -> TARGET Player3 | LEGACY RSSI=-71 dBm | FAR | legacy=14755 periodic=0 | sync=0
+13:08:30:385 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:08:30:648 -> NDT Player3 | distance=3081 mm | quality=0 (experimental)
+13:08:30:817 -> TARGET Player3 | LEGACY RSSI=-72 dBm | FAR | legacy=14759 periodic=0 | sync=0
+13:08:31:346 -> NDT Player3 | distance=104 mm | quality=0 (experimental)
+13:08:31:673 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:08:31:832 -> TARGET Player3 | LEGACY RSSI=-71 dBm | FAR | legacy=14764 periodic=0 | sync=0
+13:08:31:948 -> NDT Player3 | distance=3208 mm | quality=0 (experimental)
+13:08:32:647 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:08:32:846 -> TARGET Player3 | LEGACY RSSI=-72 dBm | FAR | legacy=14766 periodic=0 | sync=0
+13:08:33:343 -> NDT Player3 | distance=78 mm | quality=0 (experimental)
+13:08:33:855 -> TARGET Player3 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=14768 periodic=0 | sync=0
+13:08:33:946 -> NDT Player3 | distance=3122 mm | quality=0 (experimental)
+13:08:34:872 -> TARGET Player3 | LEGACY RSSI=-81 dBm | VERY_FAR | legacy=14774 periodic=0 | sync=0
+13:08:35:107 -> NDT Player3 | distance=293 mm | quality=0 (experimental)
+13:08:35:882 -> TARGET Player3 | LEGACY RSSI=-78 dBm | VERY_FAR | legacy=14779 periodic=0 | sync=0
+13:08:36:480 -> NDT Player3 | distance=29 mm | quality=0 (experimental)
+13:08:36:892 -> TARGET Player3 | LEGACY RSSI=-77 dBm | VERY_FAR | legacy=14782 periodic=0 | sync=0
+13:08:37:319 -> NDT Player3 | distance=65 mm | quality=0 (experimental)
+13:08:37:921 -> TARGET Player3 | LEGACY RSSI=-77 dBm | VERY_FAR | legacy=14788 periodic=0 | sync=0
+13:08:38:932 -> TARGET Player3 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=14791 periodic=0 | sync=0
+13:08:39:023 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:08:39:621 -> NDT Player3 | distance=3078 mm | quality=0 (experimental)
+13:08:39:941 -> TARGET Player3 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=14795 periodic=0 | sync=0
+13:08:40:951 -> TARGET Player3 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=14802 periodic=0 | sync=0
+13:08:41:961 -> TARGET Player3 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=14807 periodic=0 | sync=0
+13:08:42:789 -> NDT Player3 | distance=244 mm | quality=0 (experimental)
+13:08:42:988 -> TARGET Player3 | LEGACY RSSI=-79 dBm | VERY_FAR | legacy=14810 periodic=0 | sync=0
+13:08:43:023 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:08:44:001 -> TARGET Player3 | LEGACY RSSI=-81 dBm | VERY_FAR | legacy=14813 periodic=0 | sync=0
+13:08:44:146 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:08:44:612 -> NDT Player3 | distance=7 mm | quality=0 (experimental)
+13:08:45:013 -> TARGET Player3 | LEGACY RSSI=-79 dBm | VERY_FAR | legacy=14817 periodic=0 | sync=0
+13:08:45:423 -> NDT Player3 | distance=16 mm | quality=0 (experimental)
+13:08:45:873 -> NDT Player3 | distance=293 mm | quality=0 (experimental)
+13:08:46:031 -> TARGET Player3 | LEGACY RSSI=-78 dBm | VERY_FAR | legacy=14818 periodic=0 | sync=0
+13:08:47:041 -> TARGET Player3 | LEGACY RSSI=-73 dBm | FAR | legacy=14821 periodic=0 | sync=0
+13:08:47:355 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:08:48:066 -> TARGET Player3 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=14823 periodic=0 | sync=0
+13:08:48:069 -> NDT Player3 | distance=86 mm | quality=0 (experimental)
+13:08:49:076 -> TARGET Player3 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=14829 periodic=0 | sync=0
+13:08:49:318 -> NDT Player3 | distance=24 mm | quality=0 (experimental)
+13:08:50:093 -> TARGET Player3 | LEGACY RSSI=-78 dBm | VERY_FAR | legacy=14836 periodic=0 | sync=0
+13:08:50:190 -> NDT Player3 | distance=75 mm | quality=0 (experimental)
+13:08:51:106 -> TARGET Player3 | LEGACY RSSI=-79 dBm | VERY_FAR | legacy=14844 periodic=0 | sync=0
+13:08:51:475 -> NDT Player3 | distance=3142 mm | quality=0 (experimental)
+13:08:52:117 -> TARGET Player3 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=14848 periodic=0 | sync=0
+13:08:52:121 -> NDT Player3 | distance=25 mm | quality=0 (experimental)
+13:08:52:706 -> NDT Player3 | distance=173 mm | quality=0 (experimental)
+13:08:53:127 -> TARGET Player3 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=14852 periodic=0 | sync=0
+13:08:53:317 -> NDT Player3 | distance=12 mm | quality=0 (experimental)
+13:08:54:121 -> NDT Player3 | distance=3177 mm | quality=0 (experimental)
+13:08:54:148 -> TARGET Player3 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=14855 periodic=0 | sync=0
+13:08:55:159 -> TARGET Player3 | LEGACY RSSI=-72 dBm | FAR | legacy=14859 periodic=0 | sync=0
+13:08:55:582 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:08:56:186 -> TARGET Player3 | LEGACY RSSI=-70 dBm | FAR | legacy=14863 periodic=0 | sync=0
+13:08:57:200 -> TARGET Player3 | LEGACY RSSI=-70 dBm | FAR | legacy=14863 periodic=0 | sync=0
+13:08:58:195 -> NDT Player3 | distance=66 mm | quality=0 (experimental)
+13:08:58:213 -> TARGET Player3 | LEGACY RSSI=-70 dBm | FAR | legacy=14865 periodic=0 | sync=0
+13:08:59:223 -> TARGET Player3 | LEGACY RSSI=-73 dBm | FAR | legacy=14871 periodic=0 | sync=0
+13:08:59:518 -> NDT Player3 | distance=26 mm | quality=0 (experimental)
+13:09:00:123 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:09:00:232 -> TARGET Player3 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=14877 periodic=0 | sync=0
+13:09:00:574 -> NDT Player3 | distance=247 mm | quality=0 (experimental)
+13:09:00:835 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:09:01:246 -> TARGET Player3 | LEGACY RSSI=-77 dBm | VERY_FAR | legacy=14880 periodic=0 | sync=0
+13:09:01:570 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:09:02:262 -> TARGET Player3 | LEGACY RSSI=-77 dBm | VERY_FAR | legacy=14883 periodic=0 | sync=0
+13:09:02:839 -> NDT Player3 | distance=55 mm | quality=0 (experimental)
+13:09:03:270 -> TARGET Player3 | LEGACY RSSI=-72 dBm | FAR | legacy=14891 periodic=0 | sync=0
+13:09:03:325 -> NDT Player3 | distance=109 mm | quality=0 (experimental)
+13:09:04:282 -> TARGET Player3 | LEGACY RSSI=-70 dBm | FAR | legacy=14895 periodic=0 | sync=0
+13:09:04:822 -> NDT Player3 | distance=283 mm | quality=0 (experimental)
+13:09:05:294 -> TARGET Player3 | LEGACY RSSI=-70 dBm | FAR | legacy=14898 periodic=0 | sync=0
+13:09:05:422 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:09:06:249 -> NDT Player3 | distance=446 mm | quality=0 (experimental)
+13:09:06:317 -> TARGET Player3 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=14903 periodic=0 | sync=0
+13:09:07:328 -> TARGET Player3 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=14907 periodic=0 | sync=0
+13:09:07:409 -> NDT Player3 | distance=27 mm | quality=0 (experimental)
+13:09:08:013 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:09:08:285 -> NDT Player3 | distance=258 mm | quality=0 (experimental)
+13:09:08:353 -> TARGET Player3 | LEGACY RSSI=-78 dBm | VERY_FAR | legacy=14910 periodic=0 | sync=0
+13:09:08:516 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:09:09:108 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:09:09:368 -> TARGET Player3 | LEGACY RSSI=-77 dBm | VERY_FAR | legacy=14914 periodic=0 | sync=0
+13:09:09:832 -> NDT Player3 | distance=3359 mm | quality=0 (experimental)
+13:09:10:085 -> NDT Player3 | distance=75 mm | quality=0 (experimental)
+13:09:10:406 -> TARGET Player3 | LEGACY RSSI=-79 dBm | VERY_FAR | legacy=14918 periodic=0 | sync=0
+13:09:10:415 -> NDT Player3 | distance=50 mm | quality=0 (experimental)
+13:09:11:396 -> TARGET Player3 | LEGACY RSSI=-80 dBm | VERY_FAR | legacy=14919 periodic=0 | sync=0
+13:09:11:459 -> NDT reflector request refused for Player3: -16
+13:09:11:892 -> NDT Player3 | distance=75 mm | quality=0 (experimental)
+13:09:12:370 -> NDT Player3 | distance=51 mm | quality=0 (experimental)
+13:09:12:408 -> TARGET Player3 | LEGACY RSSI=-80 dBm | VERY_FAR | legacy=14923 periodic=0 | sync=0
+13:09:12:658 -> NDT Player3 | distance=204 mm | quality=0 (experimental)
+13:09:13:087 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:09:13:209 -> NDT Player3 | distance=3157 mm | quality=0 (experimental)
+13:09:13:429 -> TARGET Player3 | LEGACY RSSI=-81 dBm | VERY_FAR | legacy=14926 periodic=0 | sync=0
+13:09:14:444 -> TARGET Player3 | LEGACY RSSI=-81 dBm | VERY_FAR | legacy=14930 periodic=0 | sync=0
+13:09:15:454 -> TARGET Player3 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=14934 periodic=0 | sync=0
+13:09:15:530 -> NDT Player3 | distance=0 mm | quality=0 (experimental)
+13:09:16:481 -> TARGET Player3 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=14939 periodic=0 | sync=0
+13:09:16:485 -> NDT Player3 | distance=2571 mm | quality=0 (experimental)
+13:09:16:724 -> NDT Player3 | distance=5802 mm | quality=0 (experimental)
+13:09:16:881 -> NDT initiator request refused for Player3: -16
+13:09:17:499 -> TARGET Player3 | LEGACY RSSI=-79 dBm | VERY_FAR | legacy=14944 periodic=0 | sync=0
+13:09:17:613 -> NDT Player3 | distance=290 mm | quality=0 (experimental)
+13:09:18:509 -> TARGET Player3 | LEGACY RSSI=-78 dBm | VERY_FAR | legacy=14946 periodic=0 | sync=0
+13:09:18:977 -> NDT Player3 | distance=3221 mm | quality=0 (experimental)
+13:09:19:519 -> TARGET Player3 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=14950 periodic=0 | sync=0
+13:09:19:573 -> NDT Player3 | distance=2344 mm | quality=0 (experimental)
