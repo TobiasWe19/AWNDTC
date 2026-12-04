@@ -323,6 +323,9 @@ CMAKE_VERBOSE_MAKEFILE:BOOL=FALSE
 // CONF_FILE, use the CONF_FILE variable.
 CONF_FILE:STRING=C:/Users/Lenovo/Documents/AWNDTC/prj.conf
 
+//No help, variable specified on the command line.
+DEBUG_THREAD_INFO:UNINITIALIZED=Off
+
 //Path to a program.
 DTC:FILEPATH=C:/ncs/toolchains/4f5b6ad6dd/opt/bin/dtc.exe
 

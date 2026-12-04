@@ -167,7 +167,8 @@ struct wristband_state {
     int64_t last_dm_result_ms;
     uint32_t dm_success_count;
     uint32_t dm_failure_count;
-    int dm_distance_mm; /* Diagnostics only. Not a calibrated distance. */
+    int dm_distance_mm;
+    int dm_calibrated_distance_mm;
     enum dm_quality dm_last_quality;
 #endif
 };
@@ -439,10 +440,37 @@ static int dm_find_player_by_address(const bt_addr_le_t *address)
 /* An NDT result is NOT automatically reliable enough for vibration.
  * Store it separately so the original RSSI thresholds remain valid.
  */
+#ifdef CONFIG_DM_MODULE
+#define NDT_CALIBRATION_SCALE_NUMERATOR 465
+#define NDT_CALIBRATION_SCALE_DENOMINATOR 1000
+#define NDT_CALIBRATION_OFFSET_MM 263
+
+static int ndt_calibrate_distance_mm(int raw_distance_mm)
+{
+    if (raw_distance_mm < 0) {
+        return -1;
+    }
+
+    int64_t calibrated = ((int64_t)raw_distance_mm *
+                           NDT_CALIBRATION_SCALE_NUMERATOR /
+                           NDT_CALIBRATION_SCALE_DENOMINATOR) +
+                         NDT_CALIBRATION_OFFSET_MM;
+    if (calibrated < 0) {
+        calibrated = 0;
+    } else if (calibrated > 20000) {
+        calibrated = 20000;
+    }
+    return (int)calibrated;
+}
+#endif
+
 static void dm_data_ready(struct dm_result *result)
 {
     int id;
     int distance_mm = -1;
+#ifdef CONFIG_DM_HIGH_PRECISION_CALC
+    int high_precision_mm = -1;
+#endif
     const int64_t now = k_uptime_get();
     if (result == NULL) {
         return;
@@ -457,6 +485,15 @@ static void dm_data_ready(struct dm_result *result)
         if (metres >= 0.0f && metres <= 20.0f) {
             distance_mm = (int)(metres * 1000.0f + 0.5f);
         }
+#ifdef CONFIG_DM_HIGH_PRECISION_CALC
+        const float high_precision_metres =
+            result->dist_estimates.mcpd.high_precision;
+        if (high_precision_metres >= 0.0f &&
+            high_precision_metres <= 20.0f) {
+            high_precision_mm =
+                (int)(high_precision_metres * 1000.0f + 0.5f);
+        }
+#endif
     }
     k_mutex_lock(&state_mutex, K_FOREVER);
     id = dm_find_player_by_address(&result->bt_addr);
@@ -464,6 +501,8 @@ static void dm_data_ready(struct dm_result *result)
         struct wristband_state *peer = &wristbands[id - 1];
         if (distance_mm >= 0) {
             peer->dm_distance_mm = distance_mm;
+            peer->dm_calibrated_distance_mm =
+                ndt_calibrate_distance_mm(distance_mm);
             peer->dm_last_quality = result->quality;
             peer->last_dm_result_ms = now;
             peer->dm_success_count++;
@@ -474,8 +513,18 @@ static void dm_data_ready(struct dm_result *result)
     k_mutex_unlock(&state_mutex);
     /* No float printk needed: report distance in millimetres. */
     if (id > 0 && distance_mm >= 0) {
-        printk("NDT Player%d | distance=%d mm | quality=%d (experimental)\n",
-               id, distance_mm, (int)result->quality);
+        int calibrated_mm =
+            ndt_calibrate_distance_mm(distance_mm);
+#ifdef CONFIG_DM_HIGH_PRECISION_CALC
+        printk("NDT Player%d | distance=%d mm | calibrated=%d mm | "
+               "high_precision=%d mm | quality=%d (experimental calibration)\n",
+               id, distance_mm, calibrated_mm, high_precision_mm,
+               (int)result->quality);
+#else
+        printk("NDT Player%d | distance=%d mm | calibrated=%d mm | "
+               "quality=%d (experimental calibration)\n",
+               id, distance_mm, calibrated_mm, (int)result->quality);
+#endif
     }
 }
 

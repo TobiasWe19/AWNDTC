@@ -40,6 +40,9 @@ for text in (
     'ENABLE_PERIODIC',
     'DM_TEST_SEED + dm_addr_share(&info->addr->a)',
     'parsed->dm_seed + my_scanner_address_share',
+    'ndt_calibrate_distance_mm',
+    'NDT_CALIBRATION_SCALE_NUMERATOR',
+    'dm_calibrated_distance_mm',
 ):
     assert text in v4, f'Missing required element: {text}'
 assert (ROOT / 'dm.conf').exists()

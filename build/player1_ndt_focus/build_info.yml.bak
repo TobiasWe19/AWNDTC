@@ -61,6 +61,6 @@ cmake:
     zephyr-base: 'C:/ncs/v3.4.1/zephyr'
 version: '0.1.0'
 west:
-  command: 'C:\ncs\toolchains\4f5b6ad6dd\opt\bin\Scripts\west build --no-sysbuild -b xiao_ble/nrf52840 -p always -d build/player1_ndt_focus . -- -DMY_WRISTBAND_ID=1 -DNUM_WRISTBANDS=4 -DENABLE_PERIODIC=0 -DDTC_OVERLAY_FILE=boards/xiao_ble_nrf52840.overlay;boards/usb_cdc.overlay -DEXTRA_CONF_FILE=dm.conf;usb.conf'
+  command: 'C:\ncs\toolchains\4f5b6ad6dd\opt\bin\Scripts\west build --build-dir c:/Users/Lenovo/Documents/AWNDTC/build/player1_ndt_focus c:/Users/Lenovo/Documents/AWNDTC --pristine --board xiao_ble/nrf52840 --no-sysbuild -- -DEXTRA_CONF_FILE=dm.conf;usb.conf -DDTC_OVERLAY_FILE=boards/xiao_ble_nrf52840.overlay;boards/usb_cdc.overlay -DDEBUG_THREAD_INFO=Off -DMY_WRISTBAND_ID=1 -DNUM_WRISTBANDS=4 -DENABLE_PERIODIC=0'
   topdir: 'c:\ncs\v3.4.1'
   version: '1.5.0'

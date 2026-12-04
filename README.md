@@ -44,6 +44,10 @@ NDT experimental integration is intentionally not advertised as a validated rang
 7. Hardware radio events, competing legacy/extended/periodic advertisements and NDT MPSL timeslots can contend. Test each mode; reduce load before using with people.
 8. In the optional USB console variant, new USB stack settings can differ across NCS versions; check `START_HIER_DE.md`.
 
+The diagnostic `dm.conf` enables Nordic's high-precision MCPD estimator on the nRF52840. Logs retain the raw `distance` and `high_precision` estimators and add an experimental `calibrated` value. The linear calibration in `src/main.c` was derived from pooled median measurements; it does not affect RSSI selection or vibration. Treat its output as experimental until a repeatable capture passes validation at every target distance.
+
+Run `python scripts/analyze_ndt_calibration.py` to calculate the pooled per-distance medians and a linear fit again from `Messungen/`. Existing captures should be expected to show substantial scatter; a calibration should not be considered validated while individual runs remain strongly non-monotonic.
+
 ## Firmware organization
 
 - `src/main.c` – original V3 logic plus `CONFIG_DM_MODULE`-guarded experiment.
@@ -60,8 +64,8 @@ NDT experimental integration is intentionally not advertised as a validated rang
 
 1. Build two firmwares for **Player1 and Player3** with `NUM_WRISTBANDS=4`.
 2. Flash both in `ndt_focus` mode and monitor USB diagnostic messages.
-3. Expect normal player selection and the original motor patterns. Look for **successful** `NDT PlayerN | distance=...` lines, not merely `NDT module initialized`.
-4. Test with fixed 0.5, 1, 2, 3 m distances and orientation changes. Reject inconsistent/implausible distance estimates.
+3. Expect normal player selection and the original motor patterns. Compare `distance` with `high_precision` in **successful** NDT lines, not merely `NDT module initialized`.
+4. First hold both devices stationary at a measured 0.60 m separation and collect a batch; then validate at fixed 0.5, 1, 2, and 3 m distances and orientation changes. Reject inconsistent/implausible distance estimates.
 5. Rebuild both as `ndt` and compare how often real DM results arrive while periodic RSSI is also active.
 6. Only then test Player1–Player4 and later six wristbands; experimental shared seed and RF scheduling require additional development for multiplayer.
 

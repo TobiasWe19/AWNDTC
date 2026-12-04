@@ -1,0 +1,579 @@
+2026-12-04T09:23:34.815Z west build --build-dir c:/Users/Lenovo/Documents/AWNDTC/build/player1_ndt_focus c:/Users/Lenovo/Documents/AWNDTC
+2026-12-04T09:23:40.034Z [1/7] Linking C static library modules\cmsis-dsp\libmodules__cmsis-dsp.a
+2026-12-04T09:23:41.100Z [2/7] Linking C executable zephyr\zephyr_pre0.elf; Logical command for additional byproducts on target: zephyr_pre0
+2026-12-04T09:23:41.361Z [3/7] Generating linker.cmd
+2026-12-04T09:23:42.597Z [4/7] Generating isr_tables.c, isr_tables_vt.ld, isr_tables_swi.ld
+2026-12-04T09:23:42.702Z [5/7] Building C object zephyr/CMakeFiles/zephyr_final.dir/misc/empty_file.c.obj
+2026-12-04T09:23:43.871Z [6/7] Building C object zephyr/CMakeFiles/zephyr_final.dir/isr_tables.c.obj
+2026-12-04T09:23:47.315Z [7/7] Linking C executable zephyr\zephyr.elf
+2026-12-04T09:23:47.315Z Memory region         Used Size  Region Size  %age Used
+2026-12-04T09:23:47.315Z            FLASH:      233592 B       788 KB     28.95%
+2026-12-04T09:23:47.315Z              RAM:       73532 B       256 KB     28.05%
+2026-12-04T09:23:47.315Z         IDT_LIST:           0 B        32 KB      0.00%
+2026-12-04T09:23:47.315Z Generating files from C:/Users/Lenovo/Documents/AWNDTC/build/player1_ndt_focus/zephyr/zephyr.elf for board: xiao_ble/nrf52840
+2026-12-04T09:23:47.315Z Converted to uf2, output size: 467456, start address: 0x27000
+2026-12-04T09:23:47.315Z Wrote 467456 bytes to zephyr.uf2
+imum required is "1.4.6")
+2026-12-04T09:17:34.973Z -- Found BOARD.dts: C:/ncs/v3.4.1/zephyr/boards/seeed/xiao_ble/xiao_ble.dts
+2026-12-04T09:17:34.976Z -- Found devicetree overlay: boards/xiao_ble_nrf52840.overlay
+2026-12-04T09:17:34.976Z -- Found devicetree overlay: boards/usb_cdc.overlay
+2026-12-04T09:18:24.744Z -- Generated zephyr.dts: C:/Users/Lenovo/Documents/AWNDTC/build/player1_ndt_focus/zephyr/zephyr.dts
+2026-12-04T09:18:24.744Z -- Generated pickled edt: C:/Users/Lenovo/Documents/AWNDTC/build/player1_ndt_focus/zephyr/edt.pickle
+2026-12-04T09:18:25.295Z -- Generated devicetree_generated.h: C:/Users/Lenovo/Documents/AWNDTC/build/player1_ndt_focus/zephyr/include/generated/zephyr/devicetree_generated.h
+2026-12-04T09:20:20.405Z Parsing C:/ncs/v3.4.1/zephyr/Kconfig
+2026-12-04T09:20:20.406Z Loaded configuration 'C:/ncs/v3.4.1/zephyr/boards/seeed/xiao_ble/xiao_ble_defconfig'
+2026-12-04T09:20:20.406Z Merged configuration 'C:/Users/Lenovo/Documents/AWNDTC/prj.conf'
+2026-12-04T09:20:20.406Z Merged configuration 'C:/Users/Lenovo/Documents/AWNDTC/dm.conf'
+2026-12-04T09:20:20.406Z Merged configuration 'C:/Users/Lenovo/Documents/AWNDTC/usb.conf'
+2026-12-04T09:20:20.406Z Configuration saved to 'C:/Users/Lenovo/Documents/AWNDTC/build/player1_ndt_focus/zephyr/.config'
+2026-12-04T09:20:20.406Z Kconfig header saved to 'C:/Users/Lenovo/Documents/AWNDTC/build/player1_ndt_focus/zephyr/include/generated/zephyr/autoconf.h'
+2026-12-04T09:20:25.383Z -- Found GnuLd: C:/ncs/toolchains/4f5b6ad6dd/opt/zephyr-sdk/gnu/arm-zephyr-eabi/arm-zephyr-eabi/bin/ld.bfd.exe (found version "2.43.1")
+2026-12-04T09:20:37.724Z -- The C compiler identification is GNU 14.3.0
+2026-12-04T09:20:45.106Z -- The CXX compiler identification is GNU 14.3.0
+2026-12-04T09:20:46.085Z -- The ASM compiler identification is GNU
+2026-12-04T09:20:46.174Z -- Found assembler: C:/ncs/toolchains/4f5b6ad6dd/opt/zephyr-sdk/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc.exe
+2026-12-04T09:20:56.704Z -- Using ccache: C:/ncs/toolchains/4f5b6ad6dd/opt/bin/ccache.exe
+2026-12-04T09:20:59.205Z -- Found gen_kobject_list: C:/ncs/v3.4.1/zephyr/scripts/build/gen_kobject_list.py
+2026-12-04T09:21:01.547Z -- WRISTBAND BUILD: Player1 of 4, ENABLE_PERIODIC=0
+2026-12-04T09:21:01.572Z -- Configuring done (241.1s)
+2026-12-04T09:21:05.221Z -- Generating done (3.6s)
+2026-12-04T09:21:05.267Z -- Build files have been written to: C:/Users/Lenovo/Documents/AWNDTC/build/player1_ndt_focus
+2026-12-04T09:21:05.979Z -- west build: building application
+2026-12-04T09:21:07.354Z [1/539] Generating ../../zephyr/include/generated/ncs_commit.h
+2026-12-04T09:21:07.376Z [2/539] Generating ../../zephyr/include/generated/zephyr_commit.h
+2026-12-04T09:21:07.396Z [3/539] Generating ../../zephyr/include/generated/ncs_version.h
+2026-12-04T09:21:07.761Z [4/539] Generating include/generated/zephyr/version.h
+2026-12-04T09:21:07.761Z -- Zephyr version: 4.4.2 (C:/ncs/v3.4.1/zephyr), build: ncs-v3.4.1
+2026-12-04T09:22:55.842Z [5/539] Generating misc/generated/syscalls.json, misc/generated/struct_tags.json
+2026-12-04T09:22:56.189Z [6/539] Generating include/generated/device-api-sections.ld, include/generated/device-api-sections.cmake
+2026-12-04T09:22:56.323Z [7/539] Generating include/generated/zephyr/syscall_dispatch.c, include/generated/zephyr/syscall_exports_llext.c, syscall_weakdefs_llext.c, include/generated/zephyr/syscall_list.h
+2026-12-04T09:22:56.383Z [8/539] Generating include/generated/zephyr/driver-validation.h
+2026-12-04T09:22:56.384Z [9/539] Generating include/generated/zephyr/kobj-types-enum.h, include/generated/zephyr/otype-to-str.h, include/generated/zephyr/otype-to-size.h
+2026-12-04T09:22:57.011Z [10/539] Building C object zephyr/lib/heap/CMakeFiles/heap_constants.dir/heap_constants.c.obj
+2026-12-04T09:22:57.548Z [11/539] Generating ../../include/generated/zephyr/heap_constants.h
+2026-12-04T09:22:59.267Z [12/539] Building C object zephyr/CMakeFiles/offsets.dir/arch/arm/core/offsets/offsets.c.obj
+2026-12-04T09:22:59.608Z [13/539] Generating include/generated/zephyr/offsets.h
+2026-12-04T09:22:59.880Z [14/539] Building C object zephyr/arch/common/CMakeFiles/isr_tables.dir/isr_tables.c.obj
+2026-12-04T09:22:59.904Z [15/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/heap/heap.c.obj
+2026-12-04T09:23:00.020Z [16/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/libc/validate_libc.c.obj
+2026-12-04T09:23:00.060Z [17/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/clock.c.obj
+2026-12-04T09:23:00.084Z [18/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/thread_entry.c.obj
+2026-12-04T09:23:00.179Z [19/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/printk.c.obj
+2026-12-04T09:23:00.253Z [20/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/dec.c.obj
+2026-12-04T09:23:00.343Z [21/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/sem.c.obj
+2026-12-04T09:23:00.343Z [22/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_packaged.c.obj
+2026-12-04T09:23:00.380Z [23/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/cbprintf_complete.c.obj
+2026-12-04T09:23:00.481Z [24/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/hex.c.obj
+2026-12-04T09:23:00.506Z [25/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/os/assert.c.obj
+2026-12-04T09:23:00.571Z [26/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/set.c.obj
+2026-12-04T09:23:00.591Z [27/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/rb.c.obj
+2026-12-04T09:23:00.848Z [28/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/timeutil.c.obj
+2026-12-04T09:23:00.950Z [29/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitmask.c.obj
+2026-12-04T09:23:01.011Z [30/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt.c.obj
+2026-12-04T09:23:01.026Z [31/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/bitarray.c.obj
+2026-12-04T09:23:01.161Z [32/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/notify.c.obj
+2026-12-04T09:23:01.161Z [33/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/ring_buffer.c.obj
+2026-12-04T09:23:01.342Z [34/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/last_section_id.c.obj
+2026-12-04T09:23:01.343Z [35/539] Building C object zephyr/CMakeFiles/zephyr.dir/misc/generated/configs.c.obj
+2026-12-04T09:23:01.354Z [36/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/onoff.c.obj
+2026-12-04T09:23:01.392Z [37/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/utils/getopt/getopt_common.c.obj
+2026-12-04T09:23:01.524Z [38/539] Building C object zephyr/CMakeFiles/zephyr.dir/lib/uuid/uuid.c.obj
+2026-12-04T09:23:01.711Z [39/539] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/tracing/tracing_none.c.obj
+2026-12-04T09:23:01.717Z [40/539] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/mem_mgmt/mem_attr.c.obj
+2026-12-04T09:23:01.877Z [41/539] Building C object zephyr/CMakeFiles/zephyr.dir/subsys/usb/device_next/app/cdc_acm_serial.c.obj
+2026-12-04T09:23:01.944Z [42/539] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/v3.4.1/nrf/subsys/bluetooth/host_extensions/host_extensions.c.obj
+2026-12-04T09:23:01.944Z [43/539] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/v3.4.1/nrf/subsys/bluetooth/hci_vs_sdc.c.obj
+2026-12-04T09:23:01.946Z [44/539] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/v3.4.1/nrf/lib/boot_banner/banner.c.obj
+2026-12-04T09:23:01.985Z [45/539] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/v3.4.1/nrf/subsys/dm/dm_io.c.obj
+2026-12-04T09:23:02.076Z [46/539] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/v3.4.1/nrf/subsys/dm/timeslot_queue.c.obj
+2026-12-04T09:23:02.130Z [47/539] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/v3.4.1/nrf/subsys/dm/time.c.obj
+2026-12-04T09:23:02.326Z [48/539] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/v3.4.1/nrfxlib/crypto/nrf_cc310_platform/src/nrf_cc3xx_platform_mutex_zephyr.c.obj
+2026-12-04T09:23:02.341Z [49/539] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/init.c.obj
+2026-12-04T09:23:02.412Z [50/539] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/v3.4.1/nrf/subsys/dm/dm.c.obj
+2026-12-04T09:23:02.433Z [51/539] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/xip.c.obj
+2026-12-04T09:23:02.446Z [52/539] Building C object zephyr/CMakeFiles/zephyr.dir/C_/ncs/v3.4.1/nrfxlib/crypto/nrf_cc310_platform/src/nrf_cc3xx_platform_abort_zephyr.c.obj
+2026-12-04T09:23:02.533Z [53/539] Building C object zephyr/arch/common/CMakeFiles/arch__common.dir/sw_isr_common.c.obj
+2026-12-04T09:23:02.578Z [54/539] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/fatal.c.obj
+2026-12-04T09:23:02.805Z [55/539] Building ASM object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi_on_reset.S.obj
+2026-12-04T09:23:02.822Z [56/539] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/nmi.c.obj
+2026-12-04T09:23:02.873Z [57/539] Building C object zephyr/arch/arch/arm/core/CMakeFiles/arch__arm__core.dir/tls.c.obj
+2026-12-04T09:23:02.955Z [58/539] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault_s.S.obj
+2026-12-04T09:23:03.052Z [59/539] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fpu.c.obj
+2026-12-04T09:23:03.114Z [60/539] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/fault.c.obj
+2026-12-04T09:23:03.201Z [61/539] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/scb.c.obj
+2026-12-04T09:23:03.241Z [62/539] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/reset.S.obj
+2026-12-04T09:23:03.330Z [63/539] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/vector_table.S.obj
+2026-12-04T09:23:03.471Z [64/539] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/svc.S.obj
+2026-12-04T09:23:03.543Z [65/539] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_manage.c.obj
+2026-12-04T09:23:03.623Z [66/539] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/cpu_idle.c.obj
+2026-12-04T09:23:03.773Z [67/539] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/prep_c.c.obj
+2026-12-04T09:23:03.790Z [68/539] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/swap_helper.S.obj
+2026-12-04T09:23:03.850Z [69/539] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/exc_exit.c.obj
+2026-12-04T09:23:03.868Z [70/539] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread.c.obj
+2026-12-04T09:23:04.016Z [71/539] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/thread_abort.c.obj
+2026-12-04T09:23:04.037Z [72/539] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/irq_init.c.obj
+2026-12-04T09:23:04.060Z [73/539] Building C object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/isr_wrapper.c.obj
+2026-12-04T09:23:04.161Z [74/539] Building ASM object zephyr/arch/arch/arm/core/cortex_m/CMakeFiles/arch__arm__core__cortex_m.dir/__aeabi_read_tp.S.obj
+2026-12-04T09:23:04.246Z [75/539] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_mpu_regions.c.obj
+2026-12-04T09:23:04.435Z [76/539] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_core_mpu.c.obj
+2026-12-04T09:23:04.530Z [77/539] Building C object zephyr/arch/arch/arm/core/mpu/CMakeFiles/arch__arm__core__mpu.dir/arm_mpu.c.obj
+2026-12-04T09:23:04.557Z [78/539] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/errno_wrap.c.obj
+2026-12-04T09:23:04.595Z [79/539] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/chk_fail.c.obj
+2026-12-04T09:23:04.685Z [80/539] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/assert.c.obj
+2026-12-04T09:23:04.716Z [81/539] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/exit.c.obj
+2026-12-04T09:23:04.750Z [82/539] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/cbprintf.c.obj
+2026-12-04T09:23:04.773Z [83/539] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/locks.c.obj
+2026-12-04T09:23:04.842Z [84/539] Linking C static library zephyr\arch\common\libisr_tables.a
+2026-12-04T09:23:05.227Z [85/539] Building C object zephyr/lib/libc/picolibc/CMakeFiles/lib__libc__picolibc.dir/stdio.c.obj
+2026-12-04T09:23:05.240Z [86/539] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/time/time.c.obj
+2026-12-04T09:23:05.256Z [87/539] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/abort.c.obj
+2026-12-04T09:23:05.270Z [88/539] Building C object zephyr/lib/libc/common/CMakeFiles/lib__libc__common.dir/source/stdlib/malloc.c.obj
+2026-12-04T09:23:05.318Z [89/539] Building C object CMakeFiles/app.dir/src/main.c.obj
+2026-12-04T09:23:05.371Z [90/539] Building C object zephyr/lib/posix/c_lib_ext/CMakeFiles/lib__posix__c_lib_ext.dir/fnmatch.c.obj
+2026-12-04T09:23:05.374Z [91/539] Building C object zephyr/lib/net_buf/CMakeFiles/lib__net_buf.dir/buf.c.obj
+2026-12-04T09:23:05.409Z [92/539] Building C object zephyr/lib/posix/c_lib_ext/CMakeFiles/lib__posix__c_lib_ext.dir/getentropy.c.obj
+2026-12-04T09:23:05.450Z [93/539] Building C object zephyr/lib/posix/c_lib_ext/CMakeFiles/lib__posix__c_lib_ext.dir/getopt_shim.c.obj
+2026-12-04T09:23:05.680Z [94/539] Building C object zephyr/lib/net_buf/CMakeFiles/lib__net_buf.dir/buf_simple.c.obj
+2026-12-04T09:23:05.692Z [95/539] Building C object zephyr/soc/soc/nrf52840/CMakeFiles/soc__nordic.dir/validate_base_addresses.c.obj
+2026-12-04T09:23:05.745Z [96/539] Building C object zephyr/soc/soc/nrf52840/CMakeFiles/soc__nordic.dir/validate_binding_headers.c.obj
+2026-12-04T09:23:05.759Z [97/539] Building C object zephyr/soc/soc/nrf52840/CMakeFiles/soc__nordic.dir/nrf52/soc.c.obj
+2026-12-04T09:23:05.788Z [98/539] Building C object zephyr/soc/soc/nrf52840/CMakeFiles/soc__nordic.dir/common/reboot.c.obj
+2026-12-04T09:23:05.808Z [99/539] Building C object zephyr/soc/soc/nrf52840/CMakeFiles/soc__nordic.dir/validate_enabled_instances.c.obj
+2026-12-04T09:23:05.858Z [100/539] Generating linker_zephyr_pre0.cmd
+2026-12-04T09:23:05.926Z [101/539] Building C object zephyr/subsys/random/CMakeFiles/subsys__random.dir/random_entropy_device.c.obj
+2026-12-04T09:23:05.942Z [102/539] Building C object zephyr/soc/soc/nrf52840/CMakeFiles/soc__nordic.dir/common/gppi_init.c.obj
+2026-12-04T09:23:05.976Z [103/539] Building C object zephyr/soc/soc/nrf52840/CMakeFiles/soc__nordic.dir/common/gpiote_nrfx.c.obj
+2026-12-04T09:23:06.238Z [104/539] Building C object zephyr/subsys/usb/device_next/CMakeFiles/subsys__usb__device_next.dir/usbd_device.c.obj
+2026-12-04T09:23:06.238Z [105/539] Building C object zephyr/subsys/usb/device_next/CMakeFiles/subsys__usb__device_next.dir/usbd_ch9.c.obj
+2026-12-04T09:23:06.254Z [106/539] Building C object zephyr/subsys/usb/device_next/CMakeFiles/subsys__usb__device_next.dir/usbd_desc.c.obj
+2026-12-04T09:23:06.301Z [107/539] Building C object zephyr/subsys/usb/device_next/CMakeFiles/subsys__usb__device_next.dir/usbd_config.c.obj
+2026-12-04T09:23:06.359Z [108/539] Building C object zephyr/subsys/usb/device_next/CMakeFiles/subsys__usb__device_next.dir/usbd_class.c.obj
+2026-12-04T09:23:06.372Z [109/539] Building C object zephyr/subsys/usb/device_next/CMakeFiles/subsys__usb__device_next.dir/usbd_msg.c.obj
+2026-12-04T09:23:06.438Z [110/539] Building C object zephyr/subsys/usb/device_next/CMakeFiles/subsys__usb__device_next.dir/usbd_interface.c.obj
+2026-12-04T09:23:06.484Z [111/539] Building C object zephyr/subsys/usb/device_next/CMakeFiles/subsys__usb__device_next.dir/usbd_endpoint.c.obj
+2026-12-04T09:23:06.495Z [112/539] Building C object zephyr/subsys/usb/device_next/CMakeFiles/subsys__usb__device_next.dir/usbd_init.c.obj
+2026-12-04T09:23:06.511Z [113/539] Building C object zephyr/subsys/bluetooth/common/CMakeFiles/subsys__bluetooth__common.dir/addr.c.obj
+2026-12-04T09:23:06.528Z [114/539] Building C object zephyr/subsys/usb/device_next/CMakeFiles/subsys__usb__device_next.dir/usbd_core.c.obj
+2026-12-04T09:23:06.679Z [115/539] Building C object zephyr/subsys/usb/device_next/CMakeFiles/subsys__usb__device_next.dir/class/usbd_cdc_acm.c.obj
+2026-12-04T09:23:06.793Z [116/539] Building C object zephyr/subsys/bluetooth/common/CMakeFiles/subsys__bluetooth__common.dir/bt_str.c.obj
+2026-12-04T09:23:06.793Z [117/539] Building C object zephyr/subsys/bluetooth/common/CMakeFiles/subsys__bluetooth__common.dir/dummy.c.obj
+2026-12-04T09:23:06.797Z [118/539] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/addr.c.obj
+2026-12-04T09:23:06.858Z [119/539] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/data.c.obj
+2026-12-04T09:23:06.889Z [120/539] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/uuid.c.obj
+2026-12-04T09:23:06.996Z [121/539] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/hci_common.c.obj
+2026-12-04T09:23:07.028Z [122/539] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/buf.c.obj
+2026-12-04T09:23:07.211Z [123/539] Building C object zephyr/drivers/usb/common/nrf_usbd_common/CMakeFiles/drivers__usb__common__nrf_usbd_common.dir/nrf_usbd_common.c.obj
+2026-12-04T09:23:07.228Z [124/539] Building C object zephyr/drivers/usb/common/buf/CMakeFiles/drivers__usb__common__buf.dir/usb_buf.c.obj
+2026-12-04T09:23:07.278Z [125/539] Building C object zephyr/drivers/usb/udc/CMakeFiles/drivers__usb__udc.dir/udc_common.c.obj
+2026-12-04T09:23:07.338Z [126/539] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/adv.c.obj
+2026-12-04T09:23:07.396Z [127/539] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/scan.c.obj
+2026-12-04T09:23:07.518Z [128/539] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/id.c.obj
+2026-12-04T09:23:07.536Z [129/539] Building C object zephyr/drivers/usb/udc/CMakeFiles/drivers__usb__udc.dir/udc_nrf.c.obj
+2026-12-04T09:23:07.585Z [130/539] Building C object zephyr/subsys/bluetooth/host/CMakeFiles/subsys__bluetooth__host.dir/hci_core.c.obj
+2026-12-04T09:23:07.608Z [131/539] Building C object zephyr/drivers/console/CMakeFiles/drivers__console.dir/uart_console.c.obj
+2026-12-04T09:23:07.620Z [132/539] Building C object zephyr/drivers/clock_control/CMakeFiles/drivers__clock_control.dir/clock_control_nrf.c.obj
+2026-12-04T09:23:07.692Z [133/539] Building C object zephyr/drivers/gpio/CMakeFiles/drivers__gpio.dir/gpio_nrfx.c.obj
+2026-12-04T09:23:07.729Z [134/539] Building C object zephyr/drivers/entropy/CMakeFiles/drivers__entropy.dir/entropy_nrf5.c.obj
+2026-12-04T09:23:07.804Z [135/539] Building C object zephyr/drivers/entropy/CMakeFiles/drivers__entropy.dir/C_/ncs/v3.4.1/nrf/drivers/entropy/entropy_cc3xx.c.obj
+2026-12-04T09:23:07.821Z [136/539] Building C object zephyr/drivers/serial/CMakeFiles/drivers__serial.dir/C_/ncs/v3.4.1/zephyr/misc/empty_file.c.obj
+2026-12-04T09:23:07.837Z [137/539] Building C object zephyr/drivers/hwinfo/CMakeFiles/drivers__hwinfo.dir/hwinfo_weak_impl.c.obj
+2026-12-04T09:23:07.937Z [138/539] Building C object zephyr/drivers/hwinfo/CMakeFiles/drivers__hwinfo.dir/hwinfo_nrf.c.obj
+2026-12-04T09:23:07.938Z [139/539] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/common.c.obj
+2026-12-04T09:23:08.007Z [140/539] Building C object zephyr/drivers/pinctrl/CMakeFiles/drivers__pinctrl.dir/pinctrl_nrf.c.obj
+2026-12-04T09:23:08.075Z [141/539] Building C object zephyr/drivers/serial/CMakeFiles/drivers__serial.dir/uart_nrfx_uarte.c.obj
+2026-12-04T09:23:08.157Z [142/539] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/sys_clock_init.c.obj
+2026-12-04T09:23:08.208Z [143/539] Building C object modules/nrf/subsys/mpsl/init/CMakeFiles/..__nrf__subsys__mpsl__init.dir/mpsl_init.c.obj
+2026-12-04T09:23:08.250Z [144/539] Building C object zephyr/drivers/timer/CMakeFiles/drivers__timer.dir/nrf_rtc_timer.c.obj
+2026-12-04T09:23:08.330Z [145/539] Building C object modules/nrf/subsys/mpsl/fem/CMakeFiles/..__nrf__subsys__mpsl__fem.dir/api_init/mpsl_fem_api_init.c.obj
+2026-12-04T09:23:08.518Z [146/539] Building C object modules/nrf/subsys/bluetooth/controller/CMakeFiles/..__nrf__subsys__bluetooth__controller.dir/hci_driver.c.obj
+2026-12-04T09:23:08.518Z [147/539] Building C object modules/nrf/subsys/bluetooth/controller/CMakeFiles/..__nrf__subsys__bluetooth__controller.dir/hci_internal.c.obj
+2026-12-04T09:23:08.558Z [148/539] Building C object modules/nrf/subsys/bluetooth/controller/CMakeFiles/..__nrf__subsys__bluetooth__controller.dir/hci_internal_wrappers.c.obj
+2026-12-04T09:23:08.561Z [149/539] Building C object modules/nrf/lib/multithreading_lock/CMakeFiles/..__nrf__lib__multithreading_lock.dir/multithreading_lock.c.obj
+2026-12-04T09:23:08.591Z [150/539] Building C object modules/nrf/subsys/bluetooth/controller/CMakeFiles/..__nrf__subsys__bluetooth__controller.dir/crypto.c.obj
+2026-12-04T09:23:08.610Z [151/539] Building C object modules/nrf/subsys/mpsl/hwres/CMakeFiles/..__nrf__subsys__mpsl__hwres.dir/mpsl_hwres.c.obj
+2026-12-04T09:23:08.626Z [152/539] Building C object modules/nrf/drivers/mpsl/clock_control/CMakeFiles/..__nrf__drivers__mpsl__clock_control.dir/nrfx_clock_mpsl.c.obj
+2026-12-04T09:23:08.696Z [153/539] Building C object modules/nrf/drivers/hw_cc3xx/CMakeFiles/..__nrf__drivers__hw_cc3xx.dir/hw_cc3xx.c.obj
+2026-12-04T09:23:08.714Z [154/539] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/v3.4.1/modules/hal/nordic/nrfx/bsp/stable/mdk/system_nrf52840.c.obj
+2026-12-04T09:23:08.842Z [155/539] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/v3.4.1/modules/hal/nordic/nrfx/helpers/nrfx_flag32_allocator.c.obj
+2026-12-04T09:23:08.957Z [156/539] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/nrfx_glue.c.obj
+2026-12-04T09:23:08.975Z [157/539] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/v3.4.1/modules/hal/nordic/nrfx/helpers/nrfx_ram_ctrl.c.obj
+2026-12-04T09:23:08.991Z [158/539] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/v3.4.1/modules/hal/nordic/nrfx/drivers/src/nrfx_power.c.obj
+2026-12-04T09:23:09.012Z [159/539] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/v3.4.1/modules/hal/nordic/nrfx/helpers/nrfx_gppi_ppi.c.obj
+2026-12-04T09:23:09.061Z [160/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_add_f64.c.obj
+2026-12-04T09:23:09.066Z [161/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_mult_f64.c.obj
+2026-12-04T09:23:09.087Z [162/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_dot_prod_f64.c.obj
+2026-12-04T09:23:09.158Z [163/539] Building C object modules/hal_nordic/modules/hal_nordic/nrfx/CMakeFiles/nrfx.dir/C_/ncs/v3.4.1/modules/hal/nordic/nrfx/drivers/src/nrfx_gpiote.c.obj
+2026-12-04T09:23:09.194Z [164/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_abs_f64.c.obj
+2026-12-04T09:23:09.316Z [165/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_offset_f64.c.obj
+2026-12-04T09:23:09.425Z [166/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_negate_f64.c.obj
+2026-12-04T09:23:09.544Z [167/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_negate_f32.c.obj
+2026-12-04T09:23:09.568Z [168/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_clip_f32.c.obj
+2026-12-04T09:23:09.614Z [169/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_scale_f64.c.obj
+2026-12-04T09:23:09.625Z [170/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_abs_f32.c.obj
+2026-12-04T09:23:09.641Z [171/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_sub_f64.c.obj
+2026-12-04T09:23:09.661Z [172/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_dot_prod_f32.c.obj
+2026-12-04T09:23:09.676Z [173/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_mult_f32.c.obj
+2026-12-04T09:23:09.704Z [174/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_add_f32.c.obj
+2026-12-04T09:23:09.721Z [175/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_offset_f32.c.obj
+2026-12-04T09:23:09.747Z [176/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_sub_f32.c.obj
+2026-12-04T09:23:09.844Z [177/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_abs_f16.c.obj
+2026-12-04T09:23:09.854Z [178/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_add_f16.c.obj
+2026-12-04T09:23:09.938Z [179/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_scale_f32.c.obj
+2026-12-04T09:23:09.943Z [180/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_dot_prod_f16.c.obj
+2026-12-04T09:23:09.978Z [181/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_negate_f16.c.obj
+2026-12-04T09:23:10.075Z [182/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_clip_f16.c.obj
+2026-12-04T09:23:10.145Z [183/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_scale_f16.c.obj
+2026-12-04T09:23:10.267Z [184/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_add_q31.c.obj
+2026-12-04T09:23:10.285Z [185/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_mult_f16.c.obj
+2026-12-04T09:23:10.333Z [186/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_clip_q31.c.obj
+2026-12-04T09:23:10.357Z [187/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_sub_f16.c.obj
+2026-12-04T09:23:10.386Z [188/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_offset_f16.c.obj
+2026-12-04T09:23:10.404Z [189/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_dot_prod_q31.c.obj
+2026-12-04T09:23:10.443Z [190/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_abs_q31.c.obj
+2026-12-04T09:23:10.475Z [191/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_mult_q31.c.obj
+2026-12-04T09:23:10.495Z [192/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_negate_q31.c.obj
+2026-12-04T09:23:10.511Z [193/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_scale_q31.c.obj
+2026-12-04T09:23:10.669Z [194/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_offset_q31.c.obj
+2026-12-04T09:23:10.757Z [195/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_shift_q31.c.obj
+2026-12-04T09:23:10.759Z [196/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_sub_q31.c.obj
+2026-12-04T09:23:10.779Z [197/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_add_q15.c.obj
+2026-12-04T09:23:10.814Z [198/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_abs_q15.c.obj
+2026-12-04T09:23:10.828Z [199/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_dot_prod_q15.c.obj
+2026-12-04T09:23:10.845Z [200/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_mult_q15.c.obj
+2026-12-04T09:23:10.858Z [201/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_clip_q15.c.obj
+2026-12-04T09:23:10.880Z [202/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_negate_q15.c.obj
+2026-12-04T09:23:10.926Z [203/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_offset_q15.c.obj
+2026-12-04T09:23:11.010Z [204/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_clip_q7.c.obj
+2026-12-04T09:23:11.064Z [205/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_add_q7.c.obj
+2026-12-04T09:23:11.146Z [206/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_negate_q7.c.obj
+2026-12-04T09:23:11.164Z [207/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_abs_q7.c.obj
+2026-12-04T09:23:11.214Z [208/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_scale_q15.c.obj
+2026-12-04T09:23:11.236Z [209/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_dot_prod_q7.c.obj
+2026-12-04T09:23:11.291Z [210/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_mult_q7.c.obj
+2026-12-04T09:23:11.328Z [211/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_offset_q7.c.obj
+2026-12-04T09:23:11.342Z [212/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_shift_q15.c.obj
+2026-12-04T09:23:11.361Z [213/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_sub_q15.c.obj
+2026-12-04T09:23:11.380Z [214/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_shift_q7.c.obj
+2026-12-04T09:23:11.422Z [215/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_not_u32.c.obj
+2026-12-04T09:23:11.480Z [216/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_scale_q7.c.obj
+2026-12-04T09:23:11.509Z [217/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_and_u32.c.obj
+2026-12-04T09:23:11.595Z [218/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_xor_u32.c.obj
+2026-12-04T09:23:11.636Z [219/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_and_u16.c.obj
+2026-12-04T09:23:11.653Z [220/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_or_u32.c.obj
+2026-12-04T09:23:11.687Z [221/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_or_u16.c.obj
+2026-12-04T09:23:11.704Z [222/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_xor_u16.c.obj
+2026-12-04T09:23:11.746Z [223/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_or_u8.c.obj
+2026-12-04T09:23:11.845Z [224/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_sub_q7.c.obj
+2026-12-04T09:23:11.904Z [225/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_and_u8.c.obj
+2026-12-04T09:23:11.929Z [226/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_not_u16.c.obj
+2026-12-04T09:23:11.956Z [227/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_not_u8.c.obj
+2026-12-04T09:23:12.014Z [228/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/CommonTables/arm_common_tables.c.obj
+2026-12-04T09:23:12.062Z [229/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/CommonTables/arm_const_structs.c.obj
+2026-12-04T09:23:12.159Z [230/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/BasicMathFunctions/arm_xor_u8.c.obj
+2026-12-04T09:23:12.190Z [231/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/CommonTables/arm_common_tables_f16.c.obj
+2026-12-04T09:23:12.206Z [232/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/CommonTables/arm_const_structs_f16.c.obj
+2026-12-04T09:23:12.221Z [233/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_sin_q15.c.obj
+2026-12-04T09:23:12.305Z [234/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_cos_f32.c.obj
+2026-12-04T09:23:12.330Z [235/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_sin_q31.c.obj
+2026-12-04T09:23:12.356Z [236/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_cos_q31.c.obj
+2026-12-04T09:23:12.395Z [237/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_cos_q15.c.obj
+2026-12-04T09:23:12.504Z [238/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_vexp_f64.c.obj
+2026-12-04T09:23:12.523Z [239/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_sin_f32.c.obj
+2026-12-04T09:23:12.542Z [240/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_sqrt_q31.c.obj
+2026-12-04T09:23:12.557Z [241/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_sqrt_q15.c.obj
+2026-12-04T09:23:12.574Z [242/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_vlog_f32.c.obj
+2026-12-04T09:23:12.600Z [243/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_vlog_f64.c.obj
+2026-12-04T09:23:12.673Z [244/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_vexp_f32.c.obj
+2026-12-04T09:23:12.690Z [245/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_vlog_q15.c.obj
+2026-12-04T09:23:12.747Z [246/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_vlog_q31.c.obj
+2026-12-04T09:23:12.775Z [247/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_vlog_f16.c.obj
+2026-12-04T09:23:12.833Z [248/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_vexp_f16.c.obj
+2026-12-04T09:23:12.879Z [249/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_atan2_f16.c.obj
+2026-12-04T09:23:12.897Z [250/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_vinverse_f16.c.obj
+2026-12-04T09:23:12.974Z [251/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_divide_q31.c.obj
+2026-12-04T09:23:12.974Z [252/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_atan2_f32.c.obj
+2026-12-04T09:23:13.047Z [253/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_divide_q15.c.obj
+2026-12-04T09:23:13.070Z [254/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_atan2_q15.c.obj
+2026-12-04T09:23:13.112Z [255/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_inverse_f64.c.obj
+2026-12-04T09:23:13.159Z [256/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_cholesky_f64.c.obj
+2026-12-04T09:23:13.221Z [257/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_solve_upper_triangular_f64.c.obj
+2026-12-04T09:23:13.346Z [258/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/FastMathFunctions/arm_atan2_q31.c.obj
+2026-12-04T09:23:13.364Z [259/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_ldlt_f64.c.obj
+2026-12-04T09:23:13.403Z [260/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_sub_f64.c.obj
+2026-12-04T09:23:13.419Z [261/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_mult_f64.c.obj
+2026-12-04T09:23:13.440Z [262/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_solve_lower_triangular_f64.c.obj
+2026-12-04T09:23:13.457Z [263/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_qr_f64.c.obj
+2026-12-04T09:23:13.527Z [264/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_add_f32.c.obj
+2026-12-04T09:23:13.527Z [265/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_householder_f64.c.obj
+2026-12-04T09:23:13.569Z [266/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_trans_f64.c.obj
+2026-12-04T09:23:13.668Z [267/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_cmplx_trans_f32.c.obj
+2026-12-04T09:23:13.792Z [268/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_cmplx_mult_f32.c.obj
+2026-12-04T09:23:13.830Z [269/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_cholesky_f32.c.obj
+2026-12-04T09:23:13.853Z [270/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_mult_f32.c.obj
+2026-12-04T09:23:13.871Z [271/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_inverse_f32.c.obj
+2026-12-04T09:23:13.888Z [272/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_init_f32.c.obj
+2026-12-04T09:23:13.904Z [273/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_ldlt_f32.c.obj
+2026-12-04T09:23:13.941Z [274/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_solve_upper_triangular_f32.c.obj
+2026-12-04T09:23:13.969Z [275/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_scale_f32.c.obj
+2026-12-04T09:23:14.000Z [276/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_sub_f32.c.obj
+2026-12-04T09:23:14.018Z [277/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_solve_lower_triangular_f32.c.obj
+2026-12-04T09:23:14.080Z [278/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_add_q31.c.obj
+2026-12-04T09:23:14.213Z [279/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_trans_f32.c.obj
+2026-12-04T09:23:14.236Z [280/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_vec_mult_f32.c.obj
+2026-12-04T09:23:14.304Z [281/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_householder_f32.c.obj
+2026-12-04T09:23:14.323Z [282/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_qr_f32.c.obj
+2026-12-04T09:23:14.353Z [283/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_init_q31.c.obj
+2026-12-04T09:23:14.383Z [284/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_mult_opt_q31.c.obj
+2026-12-04T09:23:14.430Z [285/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_cmplx_mult_q31.c.obj
+2026-12-04T09:23:14.527Z [286/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_cmplx_trans_q31.c.obj
+2026-12-04T09:23:14.645Z [287/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_mult_fast_q31.c.obj
+2026-12-04T09:23:14.689Z [288/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_mult_q31.c.obj
+2026-12-04T09:23:14.709Z [289/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_vec_mult_q31.c.obj
+2026-12-04T09:23:14.739Z [290/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_scale_q31.c.obj
+2026-12-04T09:23:14.892Z [291/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_cmplx_mult_q15.c.obj
+2026-12-04T09:23:14.908Z [292/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_add_q15.c.obj
+2026-12-04T09:23:14.925Z [293/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_trans_q31.c.obj
+2026-12-04T09:23:14.947Z [294/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_sub_q31.c.obj
+2026-12-04T09:23:14.968Z [295/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_cmplx_trans_q15.c.obj
+2026-12-04T09:23:15.046Z [296/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_mult_fast_q15.c.obj
+2026-12-04T09:23:15.189Z [297/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_trans_q15.c.obj
+2026-12-04T09:23:15.189Z [298/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_mult_q7.c.obj
+2026-12-04T09:23:15.236Z [299/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_sub_q15.c.obj
+2026-12-04T09:23:15.236Z [300/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_init_q15.c.obj
+2026-12-04T09:23:15.381Z [301/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_vec_mult_q7.c.obj
+2026-12-04T09:23:15.405Z [302/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_mult_q15.c.obj
+2026-12-04T09:23:15.435Z [303/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_scale_q15.c.obj
+2026-12-04T09:23:15.449Z [304/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_trans_q7.c.obj
+2026-12-04T09:23:15.508Z [305/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_cmplx_mult_f16.c.obj
+2026-12-04T09:23:15.563Z [306/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_cholesky_f16.c.obj
+2026-12-04T09:23:15.579Z [307/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_add_f16.c.obj
+2026-12-04T09:23:15.598Z [308/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_vec_mult_q15.c.obj
+2026-12-04T09:23:15.617Z [309/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_init_f16.c.obj
+2026-12-04T09:23:15.793Z [310/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_cmplx_trans_f16.c.obj
+2026-12-04T09:23:15.809Z [311/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_mult_f16.c.obj
+2026-12-04T09:23:15.828Z [312/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_solve_lower_triangular_f16.c.obj
+2026-12-04T09:23:15.850Z [313/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_trans_f16.c.obj
+2026-12-04T09:23:15.866Z [314/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_solve_upper_triangular_f16.c.obj
+2026-12-04T09:23:15.884Z [315/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_scale_f16.c.obj
+2026-12-04T09:23:15.913Z [316/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_sub_f16.c.obj
+2026-12-04T09:23:15.930Z [317/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_inverse_f16.c.obj
+2026-12-04T09:23:15.963Z [318/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_qr_f16.c.obj
+2026-12-04T09:23:16.055Z [319/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_mat_vec_mult_f16.c.obj
+2026-12-04T09:23:16.183Z [320/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_kullback_leibler_f32.c.obj
+2026-12-04T09:23:16.260Z [321/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_logsumexp_dot_prod_f32.c.obj
+2026-12-04T09:23:16.274Z [322/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_logsumexp_f32.c.obj
+2026-12-04T09:23:16.296Z [323/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_max_f32.c.obj
+2026-12-04T09:23:16.337Z [324/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_kullback_leibler_f64.c.obj
+2026-12-04T09:23:16.337Z [325/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_entropy_f64.c.obj
+2026-12-04T09:23:16.378Z [326/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_entropy_f32.c.obj
+2026-12-04T09:23:16.378Z [327/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/MatrixFunctions/arm_householder_f16.c.obj
+2026-12-04T09:23:16.402Z [328/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_max_f64.c.obj
+2026-12-04T09:23:16.460Z [329/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_min_no_idx_f32.c.obj
+2026-12-04T09:23:16.559Z [330/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_max_q15.c.obj
+2026-12-04T09:23:16.604Z [331/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_min_no_idx_f64.c.obj
+2026-12-04T09:23:16.618Z [332/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_max_no_idx_f32.c.obj
+2026-12-04T09:23:16.675Z [333/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_max_no_idx_q31.c.obj
+2026-12-04T09:23:16.723Z [334/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_max_q7.c.obj
+2026-12-04T09:23:16.739Z [335/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_max_q31.c.obj
+2026-12-04T09:23:16.761Z [336/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_max_no_idx_q15.c.obj
+2026-12-04T09:23:16.811Z [337/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_max_no_idx_f64.c.obj
+2026-12-04T09:23:16.827Z [338/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_mean_f64.c.obj
+2026-12-04T09:23:16.911Z [339/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_mean_f32.c.obj
+2026-12-04T09:23:16.941Z [340/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_mean_q15.c.obj
+2026-12-04T09:23:16.955Z [341/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_min_f32.c.obj
+2026-12-04T09:23:16.974Z [342/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_max_no_idx_q7.c.obj
+2026-12-04T09:23:17.043Z [343/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_mean_q31.c.obj
+2026-12-04T09:23:17.127Z [344/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_mean_q7.c.obj
+2026-12-04T09:23:17.173Z [345/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_min_no_idx_q15.c.obj
+2026-12-04T09:23:17.201Z [346/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_min_f64.c.obj
+2026-12-04T09:23:17.232Z [347/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_min_no_idx_q31.c.obj
+2026-12-04T09:23:17.283Z [348/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_min_q31.c.obj
+2026-12-04T09:23:17.298Z [349/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_min_q7.c.obj
+2026-12-04T09:23:17.314Z [350/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_min_q15.c.obj
+2026-12-04T09:23:17.436Z [351/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_power_f32.c.obj
+2026-12-04T09:23:17.458Z [352/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_min_no_idx_q7.c.obj
+2026-12-04T09:23:17.542Z [353/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_power_f64.c.obj
+2026-12-04T09:23:17.558Z [354/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_power_q7.c.obj
+2026-12-04T09:23:17.580Z [355/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_power_q31.c.obj
+2026-12-04T09:23:17.605Z [356/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_rms_f32.c.obj
+2026-12-04T09:23:17.620Z [357/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_power_q15.c.obj
+2026-12-04T09:23:17.639Z [358/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_rms_q15.c.obj
+2026-12-04T09:23:17.667Z [359/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_rms_q31.c.obj
+2026-12-04T09:23:17.726Z [360/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_std_f64.c.obj
+2026-12-04T09:23:17.803Z [361/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_std_f32.c.obj
+2026-12-04T09:23:17.909Z [362/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_std_q15.c.obj
+2026-12-04T09:23:17.983Z [363/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_var_f32.c.obj
+2026-12-04T09:23:17.983Z [364/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_std_q31.c.obj
+2026-12-04T09:23:18.075Z [365/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmax_f64.c.obj
+2026-12-04T09:23:18.085Z [366/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_var_f64.c.obj
+2026-12-04T09:23:18.121Z [367/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmax_f32.c.obj
+2026-12-04T09:23:18.137Z [368/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_var_q31.c.obj
+2026-12-04T09:23:18.159Z [369/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_var_q15.c.obj
+2026-12-04T09:23:18.186Z [370/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmax_q31.c.obj
+2026-12-04T09:23:18.208Z [371/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmax_q15.c.obj
+2026-12-04T09:23:18.230Z [372/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmin_f32.c.obj
+2026-12-04T09:23:18.343Z [373/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmax_q7.c.obj
+2026-12-04T09:23:18.356Z [374/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmin_q15.c.obj
+2026-12-04T09:23:18.373Z [375/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmin_f64.c.obj
+2026-12-04T09:23:18.387Z [376/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmin_q31.c.obj
+2026-12-04T09:23:18.475Z [377/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmax_no_idx_q15.c.obj
+2026-12-04T09:23:18.542Z [378/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmax_no_idx_f32.c.obj
+2026-12-04T09:23:18.701Z [379/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmax_no_idx_f64.c.obj
+2026-12-04T09:23:18.714Z [380/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmin_no_idx_q15.c.obj
+2026-12-04T09:23:18.733Z [381/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmin_q7.c.obj
+2026-12-04T09:23:18.756Z [382/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmin_no_idx_f64.c.obj
+2026-12-04T09:23:18.773Z [383/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmax_no_idx_q7.c.obj
+2026-12-04T09:23:18.790Z [384/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmin_no_idx_f32.c.obj
+2026-12-04T09:23:18.812Z [385/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmin_no_idx_q7.c.obj
+2026-12-04T09:23:18.961Z [386/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmin_no_idx_q31.c.obj
+2026-12-04T09:23:19.037Z [387/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmax_no_idx_q31.c.obj
+2026-12-04T09:23:19.158Z [388/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_mse_q7.c.obj
+2026-12-04T09:23:19.159Z [389/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_mse_q15.c.obj
+2026-12-04T09:23:19.159Z [390/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_mse_q31.c.obj
+2026-12-04T09:23:19.237Z [391/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_mse_f32.c.obj
+2026-12-04T09:23:19.257Z [392/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_mse_f64.c.obj
+2026-12-04T09:23:19.274Z [393/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_accumulate_f64.c.obj
+2026-12-04T09:23:19.293Z [394/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_mse_f16.c.obj
+2026-12-04T09:23:19.313Z [395/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_max_f16.c.obj
+2026-12-04T09:23:19.332Z [396/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_accumulate_f32.c.obj
+2026-12-04T09:23:19.425Z [397/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_min_f16.c.obj
+2026-12-04T09:23:19.441Z [398/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_mean_f16.c.obj
+2026-12-04T09:23:19.495Z [399/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_power_f16.c.obj
+2026-12-04T09:23:19.531Z [400/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_std_f16.c.obj
+2026-12-04T09:23:19.639Z [401/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_entropy_f16.c.obj
+2026-12-04T09:23:19.658Z [402/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_rms_f16.c.obj
+2026-12-04T09:23:19.697Z [403/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_logsumexp_dot_prod_f16.c.obj
+2026-12-04T09:23:19.697Z [404/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_kullback_leibler_f16.c.obj
+2026-12-04T09:23:19.713Z [405/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_logsumexp_f16.c.obj
+2026-12-04T09:23:19.739Z [406/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_max_no_idx_f16.c.obj
+2026-12-04T09:23:19.897Z [407/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_var_f16.c.obj
+2026-12-04T09:23:19.937Z [408/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmax_f16.c.obj
+2026-12-04T09:23:19.944Z [409/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_min_no_idx_f16.c.obj
+2026-12-04T09:23:20.029Z [410/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_accumulate_f16.c.obj
+2026-12-04T09:23:20.075Z [411/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmin_f16.c.obj
+2026-12-04T09:23:20.093Z [412/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmax_no_idx_f16.c.obj
+2026-12-04T09:23:20.260Z [413/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_bitreversal.c.obj
+2026-12-04T09:23:20.276Z [414/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_bitreversal2.c.obj
+2026-12-04T09:23:20.337Z [415/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/StatisticsFunctions/arm_absmin_no_idx_f16.c.obj
+2026-12-04T09:23:20.353Z [416/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_f32.c.obj
+2026-12-04T09:23:20.375Z [417/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_radix2_f32.c.obj
+2026-12-04T09:23:20.439Z [418/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_radix4_f32.c.obj
+2026-12-04T09:23:20.457Z [419/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_bitreversal_f16.c.obj
+2026-12-04T09:23:20.589Z [420/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_init_f32.c.obj
+2026-12-04T09:23:20.625Z [421/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_radix2_f16.c.obj
+2026-12-04T09:23:20.704Z [422/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_init_f64.c.obj
+2026-12-04T09:23:20.744Z [423/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_radix4_f16.c.obj
+2026-12-04T09:23:20.805Z [424/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_radix8_f32.c.obj
+2026-12-04T09:23:20.805Z [425/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_f16.c.obj
+2026-12-04T09:23:20.809Z [426/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_radix4_init_f16.c.obj
+2026-12-04T09:23:20.828Z [427/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_f64.c.obj
+2026-12-04T09:23:20.846Z [428/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_init_f16.c.obj
+2026-12-04T09:23:20.865Z [429/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_radix4_q15.c.obj
+2026-12-04T09:23:20.969Z [430/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_radix2_q31.c.obj
+2026-12-04T09:23:21.158Z [431/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_radix2_q15.c.obj
+2026-12-04T09:23:21.158Z [432/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_q15.c.obj
+2026-12-04T09:23:21.162Z [433/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_init_q31.c.obj
+2026-12-04T09:23:21.253Z [434/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_dct4_init_f32.c.obj
+2026-12-04T09:23:21.269Z [435/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_radix4_q31.c.obj
+2026-12-04T09:23:21.360Z [436/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_init_q15.c.obj
+2026-12-04T09:23:21.450Z [437/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_rfft_init_f32.c.obj
+2026-12-04T09:23:21.463Z [438/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_rfft_f32.c.obj
+2026-12-04T09:23:21.484Z [439/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_q31.c.obj
+2026-12-04T09:23:21.524Z [440/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_dct4_init_q31.c.obj
+2026-12-04T09:23:21.617Z [441/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_dct4_f32.c.obj
+2026-12-04T09:23:21.641Z [442/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_radix4_init_f32.c.obj
+2026-12-04T09:23:21.668Z [443/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_dct4_q31.c.obj
+2026-12-04T09:23:21.712Z [444/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_rfft_init_q31.c.obj
+2026-12-04T09:23:21.733Z [445/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_dct4_q15.c.obj
+2026-12-04T09:23:21.801Z [446/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_rfft_init_q15.c.obj
+2026-12-04T09:23:21.852Z [447/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_rfft_q31.c.obj
+2026-12-04T09:23:22.043Z [448/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_dct4_init_q15.c.obj
+2026-12-04T09:23:22.062Z [449/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_radix4_init_q15.c.obj
+2026-12-04T09:23:22.106Z [450/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_rfft_fast_init_f32.c.obj
+2026-12-04T09:23:22.121Z [451/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_rfft_q15.c.obj
+2026-12-04T09:23:22.153Z [452/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_rfft_fast_f16.c.obj
+2026-12-04T09:23:22.189Z [453/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_rfft_fast_init_f64.c.obj
+2026-12-04T09:23:22.344Z [454/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_rfft_fast_f64.c.obj
+2026-12-04T09:23:22.358Z [455/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_rfft_fast_f32.c.obj
+2026-12-04T09:23:22.472Z [456/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_radix4_init_q31.c.obj
+2026-12-04T09:23:22.476Z [457/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_cfft_radix8_f16.c.obj
+2026-12-04T09:23:22.528Z [458/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_rfft_fast_init_f16.c.obj
+2026-12-04T09:23:22.686Z [459/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_mfcc_init_f32.c.obj
+2026-12-04T09:23:22.911Z [460/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_mfcc_init_q15.c.obj
+2026-12-04T09:23:23.014Z [461/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_mfcc_q15.c.obj
+2026-12-04T09:23:23.014Z [462/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_mfcc_init_q31.c.obj
+2026-12-04T09:23:23.023Z [463/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_mfcc_q31.c.obj
+2026-12-04T09:23:23.041Z [464/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_mfcc_f32.c.obj
+2026-12-04T09:23:23.120Z [465/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/busy_wait.c.obj
+2026-12-04T09:23:23.154Z [466/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_mfcc_init_f16.c.obj
+2026-12-04T09:23:23.380Z [467/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/main_weak.c.obj
+2026-12-04T09:23:23.427Z [468/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/banner.c.obj
+2026-12-04T09:23:23.497Z [469/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/errno.c.obj
+2026-12-04T09:23:23.519Z [470/539] Building C object modules/cmsis-dsp/CMakeFiles/modules__cmsis-dsp.dir/C_/ncs/v3.4.1/modules/lib/cmsis-dsp/Source/TransformFunctions/arm_mfcc_f16.c.obj
+2026-12-04T09:23:23.562Z [471/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/device.c.obj
+2026-12-04T09:23:23.623Z [472/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mem_slab.c.obj
+2026-12-04T09:23:23.636Z [473/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/kheap.c.obj
+2026-12-04T09:23:23.862Z [474/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/init.c.obj
+2026-12-04T09:23:23.880Z [475/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/float.c.obj
+2026-12-04T09:23:23.896Z [476/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/fatal.c.obj
+2026-12-04T09:23:23.995Z [477/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/idle.c.obj
+2026-12-04T09:23:24.027Z [478/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/version.c.obj
+2026-12-04T09:23:24.051Z [479/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mailbox.c.obj
+2026-12-04T09:23:24.071Z [480/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/msg_q.c.obj
+2026-12-04T09:23:24.178Z [481/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mutex.c.obj
+2026-12-04T09:23:24.208Z [482/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/queue.c.obj
+2026-12-04T09:23:24.226Z [483/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sem.c.obj
+2026-12-04T09:23:24.479Z [484/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/stack.c.obj
+2026-12-04T09:23:24.556Z [485/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/pipe.c.obj
+2026-12-04T09:23:24.573Z [486/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/system_work_q.c.obj
+2026-12-04T09:23:24.596Z [487/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/thread.c.obj
+2026-12-04T09:23:24.664Z [488/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/work.c.obj
+2026-12-04T09:23:24.685Z [489/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/sched.c.obj
+2026-12-04T09:23:24.786Z [490/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/condvar.c.obj
+2026-12-04T09:23:24.907Z [491/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeslicing.c.obj
+2026-12-04T09:23:24.959Z [492/539] Building C object zephyr/CMakeFiles/zephyr_pre0.dir/misc/empty_file.c.obj
+2026-12-04T09:23:24.986Z [493/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/dynamic_disabled.c.obj
+2026-12-04T09:23:25.017Z [494/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timeout.c.obj
+2026-12-04T09:23:25.045Z [495/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/events.c.obj
+2026-12-04T09:23:25.092Z [496/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/timer.c.obj
+2026-12-04T09:23:25.144Z [497/539] Building C object zephyr/kernel/CMakeFiles/kernel.dir/mempool.c.obj
+2026-12-04T09:23:25.335Z [498/539] Linking C static library app\libapp.a
+2026-12-04T09:23:25.775Z [499/539] Linking C static library zephyr\arch\common\libarch__common.a
+2026-12-04T09:23:25.812Z [500/539] Linking C static library zephyr\libzephyr.a
+2026-12-04T09:23:25.891Z [501/539] Linking C static library zephyr\arch\arch\arm\core\libarch__arm__core.a
+2026-12-04T09:23:26.057Z [502/539] Linking C static library zephyr\lib\libc\picolibc\liblib__libc__picolibc.a
+2026-12-04T09:23:26.083Z [503/539] Linking C static library zephyr\arch\arch\arm\core\mpu\libarch__arm__core__mpu.a
+2026-12-04T09:23:26.109Z [504/539] Linking C static library zephyr\arch\arch\arm\core\cortex_m\libarch__arm__core__cortex_m.a
+2026-12-04T09:23:26.134Z [505/539] Linking C static library zephyr\lib\libc\common\liblib__libc__common.a
+2026-12-04T09:23:26.275Z [506/539] Linking C static library zephyr\lib\net_buf\liblib__net_buf.a
+2026-12-04T09:23:26.352Z [507/539] Linking C static library zephyr\lib\posix\c_lib_ext\liblib__posix__c_lib_ext.a
+2026-12-04T09:23:26.458Z [508/539] Linking C static library zephyr\soc\soc\nrf52840\libsoc__nordic.a
+2026-12-04T09:23:26.978Z [509/539] Linking C static library zephyr\subsys\bluetooth\common\libsubsys__bluetooth__common.a
+2026-12-04T09:23:27.051Z [510/539] Linking C static library zephyr\drivers\usb\common\nrf_usbd_common\libdrivers__usb__common__nrf_usbd_common.a
+2026-12-04T09:23:27.080Z [511/539] Linking C static library zephyr\subsys\bluetooth\host\libsubsys__bluetooth__host.a
+2026-12-04T09:23:27.110Z [512/539] Linking C static library zephyr\subsys\random\libsubsys__random.a
+2026-12-04T09:23:27.149Z [513/539] Linking C static library zephyr\drivers\usb\common\buf\libdrivers__usb__common__buf.a
+2026-12-04T09:23:27.182Z [514/539] Linking C static library zephyr\drivers\usb\udc\libdrivers__usb__udc.a
+2026-12-04T09:23:27.527Z [515/539] Linking C static library zephyr\subsys\usb\device_next\libsubsys__usb__device_next.a
+2026-12-04T09:23:27.563Z [516/539] Linking C static library zephyr\drivers\clock_control\libdrivers__clock_control.a
+2026-12-04T09:23:27.644Z [517/539] Linking C static library zephyr\drivers\console\libdrivers__console.a
+2026-12-04T09:23:27.893Z [518/539] Linking C static library zephyr\drivers\entropy\libdrivers__entropy.a
+2026-12-04T09:23:28.172Z [519/539] Linking C static library zephyr\drivers\hwinfo\libdrivers__hwinfo.a
+2026-12-04T09:23:28.228Z [520/539] Linking C static library zephyr\drivers\gpio\libdrivers__gpio.a
+2026-12-04T09:23:28.313Z [521/539] Linking C static library zephyr\drivers\timer\libdrivers__timer.a
+2026-12-04T09:23:28.381Z [522/539] Linking C static library zephyr\drivers\pinctrl\libdrivers__pinctrl.a
+2026-12-04T09:23:28.422Z [523/539] Linking C static library zephyr\drivers\serial\libdrivers__serial.a
+2026-12-04T09:23:28.663Z [524/539] Linking C static library modules\nrf\subsys\bluetooth\controller\lib..__nrf__subsys__bluetooth__controller.a
+2026-12-04T09:23:28.684Z [525/539] Linking C static library modules\nrf\lib\multithreading_lock\lib..__nrf__lib__multithreading_lock.a
+2026-12-04T09:23:28.685Z [526/539] Linking C static library modules\nrf\subsys\mpsl\init\lib..__nrf__subsys__mpsl__init.a
+2026-12-04T09:23:28.812Z [527/539] Linking C static library modules\nrf\subsys\mpsl\fem\lib..__nrf__subsys__mpsl__fem.a
+2026-12-04T09:23:28.856Z [528/539] Linking C static library modules\nrf\subsys\mpsl\hwres\lib..__nrf__subsys__mpsl__hwres.a
+2026-12-04T09:23:29.146Z [529/539] Linking C static library modules\nrf\drivers\hw_cc3xx\lib..__nrf__drivers__hw_cc3xx.a
+2026-12-04T09:23:29.147Z [530/539] Linking C static library modules\nrf\drivers\mpsl\clock_control\lib..__nrf__drivers__mpsl__clock_control.a
+2026-12-04T09:23:29.153Z [531/539] Linking C static library modules\hal_nordic\modules\hal_nordic\nrfx\libnrfx.a
+2026-12-04T09:23:29.313Z [532/539] Linking C static library zephyr\kernel\libkernel.a
+2026-12-04T09:23:29.852Z [533/539] Linking C static library modules\cmsis-dsp\libmodules__cmsis-dsp.a
+2026-12-04T09:23:29.853Z [31mFAILED: [code=1] [0mmodules/cmsis-dsp/libmodules__cmsis-dsp.a 
+2026-12-04T09:23:29.853Z C:\WINDOWS\system32\cmd.exe /C "cd . && ccache C:\ncs\toolchains\4f5b6ad6dd\opt\bin\cmake.exe -E rm -f modules\cmsis-dsp\libmodules__cmsis-dsp.a && ccache C:\ncs\toolchains\4f5b6ad6dd\opt\zephyr-sdk\gnu\arm-zephyr-eabi\bin\arm-zephyr-eabi-ar.exe qc modules\cmsis-dsp\libmodules__cmsis-dsp.a  @CMakeFiles\modules__cmsis-dsp.rsp && ccache C:\ncs\toolchains\4f5b6ad6dd\opt\zephyr-sdk\gnu\arm-zephyr-eabi\bin\arm-zephyr-eabi-ranlib.exe modules\cmsis-dsp\libmodules__cmsis-dsp.a && cd ."
+2026-12-04T09:23:29.853Z C:\ncs\toolchains\4f5b6ad6dd\opt\zephyr-sdk\gnu\arm-zephyr-eabi\bin\arm-zephyr-eabi-ar.exe: unable to copy file 'modules\cmsis-dsp\libmodules__cmsis-dsp.a'; reason: Invalid argument
+2026-12-04T09:23:29.853Z ninja: build stopped: subcommand failed.

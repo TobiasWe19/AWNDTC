@@ -7592,3 +7592,167 @@ events:
         - "C:\\Users\\Lenovo\\.dotnet\\tools"
       CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Zephyr-Kernel"
 ...
+
+---
+events:
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/share/cmake-4.2/Modules/FindPython/Support.cmake:2437 (find_program)"
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/share/cmake-4.2/Modules/FindPython3.cmake:671 (include)"
+      - "C:/ncs/v3.4.1/zephyr/cmake/modules/python.cmake:41 (find_package)"
+      - "C:/ncs/v3.4.1/zephyr/cmake/modules/zephyr_default.cmake:129 (include)"
+      - "C:/ncs/v3.4.1/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "C:/ncs/v3.4.1/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:2 (find_package)"
+    mode: "program"
+    variable: "_Python3_EXECUTABLE_DEBUG"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "python3.15_d"
+      - "python3.14_d"
+      - "python3.13_d"
+      - "python3.12_d"
+      - "python3_d"
+      - "python_d"
+    candidate_directories:
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/"
+    searched_directories:
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/python3.15_d.com"
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/python3.15_d.exe"
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/python3.15_d"
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/python3.14_d.com"
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/python3.14_d.exe"
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/python3.14_d"
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/python3.13_d.com"
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/python3.13_d.exe"
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/python3.13_d"
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/python3.12_d.com"
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/python3.12_d.exe"
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/python3.12_d"
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/python3_d.com"
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/python3_d.exe"
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/python3_d"
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/python_d.com"
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/python_d.exe"
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/bin/python_d"
+    found: false
+    search_context:
+      ENV{PATH}:
+        - "C:\\ncs\\toolchains\\4f5b6ad6dd"
+        - "C:\\ncs\\toolchains\\4f5b6ad6dd\\mingw64\\bin"
+        - "C:\\ncs\\toolchains\\4f5b6ad6dd\\bin"
+        - "C:\\ncs\\toolchains\\4f5b6ad6dd\\opt\\bin"
+        - "C:\\ncs\\toolchains\\4f5b6ad6dd\\opt\\bin\\Scripts"
+        - "C:\\ncs\\toolchains\\4f5b6ad6dd\\opt\\nanopb\\generator-bin"
+        - "C:\\ncs\\toolchains\\4f5b6ad6dd\\nrfutil\\bin"
+        - "C:\\ncs\\toolchains\\4f5b6ad6dd\\opt\\zephyr-sdk\\gnu\\arm-zephyr-eabi\\bin"
+        - "C:\\ncs\\toolchains\\4f5b6ad6dd\\opt\\zephyr-sdk\\gnu\\riscv64-zephyr-elf\\bin"
+        - "c:\\Users\\Lenovo\\.vscode\\extensions\\nordic-semiconductor.nrf-connect-2026.10.2941-win32-x64\\platform\\nrfutil\\lib\\nrfutil-sdk-manager"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\Common Files\\Apple\\Apple Application Support"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\dotnet\\"
+        - "C:\\Program Files (x86)\\CODESYS\\APInstaller\\"
+        - "C:\\Program Files\\MATLAB\\R2025b\\runtime\\win64"
+        - "C:\\Program Files\\MATLAB\\R2025b\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Lenovo\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo\\AppData\\Local\\Unity\\bin"
+        - "C:\\Users\\Lenovo\\.dotnet\\tools"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Zephyr-Kernel"
+  -
+    kind: "find-v1"
+    backtrace:
+      - "C:/ncs/v3.4.1/zephyr/cmake/compiler/gcc/target.cmake:8 (find_program)"
+      - "C:/ncs/v3.4.1/zephyr/cmake/modules/FindTargetTools.cmake:103 (include)"
+      - "C:/ncs/v3.4.1/zephyr/cmake/modules/kernel.cmake:25 (find_package)"
+      - "C:/ncs/v3.4.1/zephyr/cmake/modules/zephyr_default.cmake:145 (include)"
+      - "C:/ncs/v3.4.1/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:66 (include)"
+      - "C:/ncs/v3.4.1/zephyr/share/zephyr-package/cmake/ZephyrConfig.cmake:97 (include_boilerplate)"
+      - "CMakeLists.txt:2 (find_package)"
+    mode: "program"
+    variable: "CMAKE_C_COMPILER"
+    description: "Path to a program."
+    settings:
+      SearchFramework: "NEVER"
+      SearchAppBundle: "NEVER"
+      CMAKE_FIND_USE_CMAKE_PATH: true
+      CMAKE_FIND_USE_CMAKE_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_SYSTEM_ENVIRONMENT_PATH: true
+      CMAKE_FIND_USE_CMAKE_SYSTEM_PATH: true
+      CMAKE_FIND_USE_INSTALL_PREFIX: true
+    names:
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/zephyr-sdk/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc"
+    candidate_directories:
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/zephyr-sdk/gnu/"
+    searched_directories:
+      - "C:/ncs/toolchains/4f5b6ad6dd/opt/zephyr-sdk/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc.com"
+    found: "C:/ncs/toolchains/4f5b6ad6dd/opt/zephyr-sdk/gnu/arm-zephyr-eabi/bin/arm-zephyr-eabi-gcc.exe"
+    search_context:
+      CMAKE_PREFIX_PATH:
+        - "C:/ncs/toolchains/4f5b6ad6dd/opt/zephyr-sdk/hosttools/qemu"
+        - "C:/ncs/toolchains/4f5b6ad6dd/opt/zephyr-sdk/hosttools/qemu-arc"
+        - "C:/ncs/toolchains/4f5b6ad6dd/opt/zephyr-sdk/hosttools/openocd"
+      ENV{PATH}:
+        - "C:\\ncs\\toolchains\\4f5b6ad6dd"
+        - "C:\\ncs\\toolchains\\4f5b6ad6dd\\mingw64\\bin"
+        - "C:\\ncs\\toolchains\\4f5b6ad6dd\\bin"
+        - "C:\\ncs\\toolchains\\4f5b6ad6dd\\opt\\bin"
+        - "C:\\ncs\\toolchains\\4f5b6ad6dd\\opt\\bin\\Scripts"
+        - "C:\\ncs\\toolchains\\4f5b6ad6dd\\opt\\nanopb\\generator-bin"
+        - "C:\\ncs\\toolchains\\4f5b6ad6dd\\nrfutil\\bin"
+        - "C:\\ncs\\toolchains\\4f5b6ad6dd\\opt\\zephyr-sdk\\gnu\\arm-zephyr-eabi\\bin"
+        - "C:\\ncs\\toolchains\\4f5b6ad6dd\\opt\\zephyr-sdk\\gnu\\riscv64-zephyr-elf\\bin"
+        - "c:\\Users\\Lenovo\\.vscode\\extensions\\nordic-semiconductor.nrf-connect-2026.10.2941-win32-x64\\platform\\nrfutil\\lib\\nrfutil-sdk-manager"
+        - "C:\\Windows\\system32"
+        - "C:\\Windows"
+        - "C:\\Windows\\System32\\Wbem"
+        - "C:\\Windows\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\Windows\\System32\\OpenSSH\\"
+        - "C:\\Program Files (x86)\\Common Files\\Apple\\Apple Application Support"
+        - "C:\\WINDOWS\\system32"
+        - "C:\\WINDOWS"
+        - "C:\\WINDOWS\\System32\\Wbem"
+        - "C:\\WINDOWS\\System32\\WindowsPowerShell\\v1.0\\"
+        - "C:\\WINDOWS\\System32\\OpenSSH\\"
+        - "C:\\Program Files\\dotnet\\"
+        - "C:\\Program Files (x86)\\dotnet\\"
+        - "C:\\Program Files (x86)\\CODESYS\\APInstaller\\"
+        - "C:\\Program Files\\MATLAB\\R2025b\\runtime\\win64"
+        - "C:\\Program Files\\MATLAB\\R2025b\\bin"
+        - "C:\\Program Files\\Git\\cmd"
+        - "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python314\\Scripts\\"
+        - "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Python314\\"
+        - "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Python\\Launcher\\"
+        - "C:\\Users\\Lenovo\\AppData\\Local\\Microsoft\\WindowsApps"
+        - "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\Microsoft VS Code\\bin"
+        - "C:\\Users\\Lenovo\\AppData\\Local\\GitHubDesktop\\bin"
+        - "C:\\Users\\Lenovo\\AppData\\Local\\Programs\\cursor\\resources\\app\\bin"
+        - "C:\\Users\\Lenovo\\AppData\\Local\\Unity\\bin"
+        - "C:\\Users\\Lenovo\\.dotnet\\tools"
+      CMAKE_INSTALL_PREFIX: "C:/Program Files (x86)/Zephyr-Kernel"
+...

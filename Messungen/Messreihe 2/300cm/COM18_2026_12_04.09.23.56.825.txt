@@ -1,0 +1,242 @@
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBNO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+NO WRISTBAND DETECTED | NO_SIGNAL
+TARGET Player1 | LEGACY RSSI=-77 dBm | VERY_FAR | legacy=3 periodic=0 | sync=0
+NDT initiator request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-77 dBm | VERY_FAR | legacy=8 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+NDT initiator request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=13 periodic=0 | sync=0
+TARGET Player1 | LEGACY RSSI=-74 dBm | FAR | legacy=17 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-74 dBm | FAR | legacy=22 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=25 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=29 periodic=0 | sync=0
+NDT Player1 | distance=704 mm | high_precision=-1 mm | quality=0 (experimental)
+TARGET Player1 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=33 periodic=0 | sync=0
+NDT initiator request refused for Player1: -16
+NDT initiator request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-74 dBm | FAR | legacy=37 periodic=0 | sync=0
+NDT initiator request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-73 dBm | FAR | legacy=40 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-73 dBm | FAR | legacy=43 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-74 dBm | FAR | legacy=48 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-73 dBm | FAR | legacy=51 periodic=0 | sync=0
+NDT Player1 | distance=1465 mm | high_precision=-1 mm | quality=0 (experimental)
+NDT initiator request refused for Player1: -16
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-81 dBm | VERY_FAR | legacy=58 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=64 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+NDT reflector request refused for Player1: -16
+NDT Player1 | distance=1172 mm | high_precision=-1 mm | quality=0 (experimental)
+TARGET Player1 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=68 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-77 dBm | VERY_FAR | legacy=73 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+NDT Player1 | distance=1758 mm | high_precision=-1 mm | quality=0 (experimental)
+TARGET Player1 | LEGACY RSSI=-74 dBm | FAR | legacy=78 periodic=0 | sync=0
+NDT Player1 | distance=1465 mm | high_precision=-1 mm | quality=0 (experimental)
+TARGET Player1 | LEGACY RSSI=-74 dBm | FAR | legacy=80 periodic=0 | sync=0
+NDT initiator request refused for Player1: -16
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=85 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+NDT Player1 | distance=1758 mm | high_precision=-1 mm | quality=0 (experimental)
+TARGET Player1 | LEGACY RSSI=-74 dBm | FAR | legacy=88 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-74 dBm | FAR | legacy=93 periodic=0 | sync=0
+NDT initiator request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-73 dBm | FAR | legacy=100 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-73 dBm | FAR | legacy=105 periodic=0 | sync=0
+TARGET Player1 | LEGACY RSSI=-74 dBm | FAR | legacy=112 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+NDT Player1 | distance=1465 mm | high_precision=6468 mm | quality=0 (experimental)
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-72 dBm | FAR | legacy=117 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-72 dBm | FAR | legacy=123 periodic=0 | sync=0
+NDT Player1 | distance=2930 mm | high_precision=6413 mm | quality=0 (experimental)
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-74 dBm | FAR | legacy=128 periodic=0 | sync=0
+TARGET Player1 | LEGACY RSSI=-71 dBm | FAR | legacy=132 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+NDT Player1 | distance=2051 mm | high_precision=1610 mm | quality=0 (experimental)
+TARGET Player1 | LEGACY RSSI=-71 dBm | FAR | legacy=135 periodic=0 | sync=0
+NDT Player1 | distance=1465 mm | high_precision=-1 mm | quality=0 (experimental)
+TARGET Player1 | LEGACY RSSI=-72 dBm | FAR | legacy=139 periodic=0 | sync=0
+NDT Player1 | distance=1465 mm | high_precision=2379 mm | quality=0 (experimental)
+NDT reflector request refused for Player1: -16
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-71 dBm | FAR | legacy=144 periodic=0 | sync=0
+NDT Player1 | distance=1476 mm | high_precision=-1 mm | quality=0 (experimental)
+NDT reflector request refused for Player1: -16
+NDT reflector request refused for Player1: -16
+NDT Player1 | distance=1230 mm | high_precision=-1 mm | quality=0 (experimental)
+TARGET Player1 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=149 periodic=0 | sync=0
+NDT Player1 | distance=1143 mm | high_precision=-1 mm | quality=0 (experimental)
+NDT Player1 | distance=1256 mm | high_precision=-1 mm | quality=0 (experimental)
+TARGET Player1 | LEGACY RSSI=-77 dBm | VERY_FAR | legacy=153 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+NDT Player1 | distance=1226 mm | high_precision=-1 mm | quality=0 (experimental)
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-77 dBm | VERY_FAR | legacy=157 periodic=0 | sync=0
+NDT initiator request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-80 dBm | VERY_FAR | legacy=162 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-80 dBm | VERY_FAR | legacy=167 periodic=0 | sync=0
+NDT initiator request refused for Player1: -16
+NDT Player1 | distance=1149 mm | high_precision=1702 mm | quality=0 (experimental)
+TARGET Player1 | LEGACY RSSI=-80 dBm | VERY_FAR | legacy=170 periodic=0 | sync=0
+NDT initiator request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-79 dBm | VERY_FAR | legacy=174 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-80 dBm | VERY_FAR | legacy=177 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-80 dBm | VERY_FAR | legacy=178 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-79 dBm | VERY_FAR | legacy=184 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-78 dBm | VERY_FAR | legacy=189 periodic=0 | sync=0
+TARGET Player1 | LEGACY RSSI=-79 dBm | VERY_FAR | legacy=193 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+NDT Player1 | distance=1154 mm | high_precision=-1 mm | quality=0 (experimental)
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-79 dBm | VERY_FAR | legacy=199 periodic=0 | sync=0
+NDT Player1 | distance=1092 mm | high_precision=-1 mm | quality=0 (experimental)
+NDT reflector request refused for Player1: -16
+NDT Player1 | distance=1096 mm | high_precision=1354 mm | quality=0 (experimental)
+TARGET Player1 | LEGACY RSSI=-79 dBm | VERY_FAR | legacy=204 periodic=0 | sync=0
+TARGET Player1 | LEGACY RSSI=-79 dBm | VERY_FAR | legacy=207 periodic=0 | sync=0
+TARGET Player1 | LEGACY RSSI=-78 dBm | VERY_FAR | legacy=210 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+NDT Player1 | distance=1192 mm | high_precision=-1 mm | quality=0 (experimental)
+TARGET Player1 | LEGACY RSSI=-77 dBm | VERY_FAR | legacy=214 periodic=0 | sync=0
+NDT Player1 | distance=1325 mm | high_precision=-1 mm | quality=0 (experimental)
+NDT reflector request refused for Player1: -16
+NDT initiator request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-77 dBm | VERY_FAR | legacy=218 periodic=0 | sync=0
+TARGET Player1 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=222 periodic=0 | sync=0
+TARGET Player1 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=226 periodic=0 | sync=0
+NDT initiator request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=231 periodic=0 | sync=0
+NDT initiator request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=233 periodic=0 | sync=0
+NDT Player1 | distance=1238 mm | high_precision=-1 mm | quality=0 (experimental)
+TARGET Player1 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=238 periodic=0 | sync=0
+NDT initiator request refused for Player1: -16
+NDT Player1 | distance=1265 mm | high_precision=-1 mm | quality=0 (experimental)
+NDT initiator request refused for Player1: -16
+NDT Player1 | distance=1225 mm | high_precision=2653 mm | quality=0 (experimental)
+TARGET Player1 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=242 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=248 periodic=0 | sync=0
+NDT Player1 | distance=1281 mm | high_precision=-1 mm | quality=0 (experimental)
+NDT Player1 | distance=1250 mm | high_precision=-1 mm | quality=0 (experimental)
+TARGET Player1 | LEGACY RSSI=-75 dBm | VERY_FAR | legacy=250 periodic=0 | sync=0
+NDT initiator request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=254 periodic=0 | sync=0
+NDT initiator request refused for Player1: -16
+NDT Player1 | distance=1236 mm | high_precision=2004 mm | quality=0 (experimental)
+NDT Player1 | distance=1303 mm | high_precision=-1 mm | quality=0 (experimental)
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=259 periodic=0 | sync=0
+NDT Player1 | distance=1273 mm | high_precision=-1 mm | quality=0 (experimental)
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-76 dBm | VERY_FAR | legacy=264 periodic=0 | sync=0
+TARGET Player1 | LEGACY RSSI=-77 dBm | VERY_FAR | legacy=268 periodic=0 | sync=0
+NDT Player1 | distance=1600 mm | high_precision=-1 mm | quality=0 (experimental)
+TARGET Player1 | LEGACY RSSI=-77 dBm | VERY_FAR | legacy=272 periodic=0 | sync=0
+NDT reflector request refused for Player1: -16
+TARGET Player1 | LEGACY RSSI=-78 dBm | VERY_FAR | legacy=275 periodic=0 | sync=0
+TARGET Player1 | LEGACY RSSI=-77 dBm | VERY_FAR | legacy=281 periodic=0 | sync=0
+TARGET Player1 | LEGACY RSSI=-77 dBm | VERY_FAR | legacy=288 periodic=0 | sync=0
+TARGET Player1 | LEGACY RSSI=-78 dBm | VERY_FAR | legacy=291 periodic=0 | sync=0
+NDT Player1 | distance=3668 mm | high_precision=-1 mm | quality=0 (experimental)
+NDT initiator request refused for Player1: -16

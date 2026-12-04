@@ -3513,7 +3513,7 @@
     "CONFIG_DM_HIGH_PRECISION_CALC",
     "y",
     "bool",
-    "n",
+    "y",
     "assign",
     [
       "C:/Users/Lenovo/Documents/AWNDTC/dm.conf",
@@ -3543,11 +3543,11 @@
     "CONFIG_DM_MIN_TIME_BETWEEN_TIMESLOTS_US",
     "y",
     "int",
-    "8000",
+    "180000",
     "default",
     [
       "C:/ncs/v3.4.1/nrf/modules/..\\subsys\\dm/Kconfig",
-      39
+      38
     ]
   ],
   [
