@@ -162,8 +162,7 @@ struct wristband_state {
     /* Remember the peer identity used to match Nordic DM callbacks. */
     bool dm_address_valid;
     bt_addr_le_t dm_address;
-    int64_t last_dm_initiated_ms;
-    int64_t last_dm_reflector_ms;
+    int64_t last_dm_request_ms;     //gleicher Zeitstempel für Sender und Empfänger
     int64_t last_dm_result_ms;
     uint32_t dm_success_count;
     uint32_t dm_failure_count;
@@ -204,12 +203,16 @@ static bool motor_state;
 static int64_t last_motor_change_ms;
 static int64_t last_rssi_evaluation_ms;
 static int64_t last_diagnostic_ms;
+
+//folgendes soll -16 error verhindern, indem keine Anfragen gleichzeitig geschickt werden, sondern nacheinander
 #ifdef CONFIG_DM_MODULE
 static bool dm_initialized;
 static uint32_t my_scanner_address_share;
-#define DM_INITIATOR_MIN_GAP_MS 450
-#define DM_REFLECTOR_MIN_GAP_MS 300
+
+/* Minimum interval between ANY two DM requests to the same peer. */
+#define DM_PEER_MIN_GAP_MS 500
 #endif
+
 
 /* ================================================================
  * 7. PLAYERS AND PAIR EXCLUSION
@@ -551,8 +554,10 @@ static void legacy_scanned_for_dm(struct bt_le_ext_adv *adv,
     if (peer_id > 0) {
         struct wristband_state *peer = &wristbands[peer_id - 1];
         if (filter_is_fresh(&peer->legacy, now, WRISTBAND_TIMEOUT_MS) &&
-            now - peer->last_dm_reflector_ms >= DM_REFLECTOR_MIN_GAP_MS) {
-            peer->last_dm_reflector_ms = now;
+            (peer->last_dm_request_ms == 0 ||
+            now - peer->last_dm_request_ms >= DM_PEER_MIN_GAP_MS)) {
+
+            peer->last_dm_request_ms = now;
             request = true;
         }
     }
@@ -592,11 +597,13 @@ static void dm_try_initiate_from_scan_response(
     k_mutex_lock(&state_mutex, K_FOREVER);
     if (selected_target_id == parsed->id) {
         struct wristband_state *peer = &wristbands[parsed->id - 1];
-        if (now - peer->last_dm_initiated_ms >= DM_INITIATOR_MIN_GAP_MS &&
+        if ((peer->last_dm_request_ms == 0 ||
+            now - peer->last_dm_request_ms >= DM_PEER_MIN_GAP_MS) &&
             filter_is_fresh(&peer->legacy, now, WRISTBAND_TIMEOUT_MS) &&
             peer->dm_address_valid &&
             bt_addr_le_cmp(&peer->dm_address, info->addr) == 0) {
-            peer->last_dm_initiated_ms = now;
+
+            peer->last_dm_request_ms = now;
             request = true;
         }
     }
