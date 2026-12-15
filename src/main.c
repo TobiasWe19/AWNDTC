@@ -12,13 +12,8 @@
  * Only the nearest eligible wristband is chosen for periodic synchronization.
  * At most ONE periodic sync object exists on this wristband at any time.
  *
- * The legacy filter ranks targets, while the periodic filter (when fresh)
- * drives the vibration level for the selected target. If periodic reports
- * stop arriving, the selected target's legacy RSSI is used automatically.
- *
- * Important: RSSI is a proximity indicator, NOT a distance in meters.
- * Optional NDT diagnostic ranging is initiated only for the selected peer.
- * NDT does NOT affect the original RSSI-to-vibration mapping yet.
+ * Legacy RSSI selects the target in all modes. The motor can use RSSI,
+ * filtered calibrated NDT, or NDT with an RSSI fallback. Test on a bench.
  * This is experimental firmware; RF scheduling, SDK support and motor
  * hardware must be validated before using it with participants.
  */
@@ -87,6 +82,30 @@ BUILD_ASSERT(NUM_WRISTBANDS <= 255, "The wire format supports IDs up to 255");
 #ifndef ENABLE_PERIODIC
 #define ENABLE_PERIODIC 1
 #endif
+
+/* Motor source only. The radio mode is still set by build_player.ps1. */
+enum vibration_mode { VIB_RSSI_ONLY, VIB_NDT_ONLY, VIB_HYBRID };
+#ifndef VIBRATION_MODE
+#define VIBRATION_MODE VIB_HYBRID
+#endif
+BUILD_ASSERT(VIBRATION_MODE == VIB_RSSI_ONLY || VIBRATION_MODE == VIB_NDT_ONLY ||
+             VIBRATION_MODE == VIB_HYBRID, "Invalid vibration mode");
+#ifndef CONFIG_DM_MODULE
+BUILD_ASSERT(VIBRATION_MODE != VIB_NDT_ONLY, "NDT-only requires ndt_focus or ndt");
+#endif
+/* Motor filter settings. EMA weights apply once per new valid NDT result. */
+#define VIB_NDT_FRESH_MS          1500
+#define VIB_NDT_SAMPLES              5
+#define VIB_NDT_EMA_PERCENT         60
+#define VIB_NDT_GUARD_PERCENT       35
+#define VIB_RSSI_CHECK_MS          600
+#define VIB_NDT_HYST_MM            100
+#define VIB_NDT_STOP_MM           3000
+BUILD_ASSERT(VIB_NDT_SAMPLES > 0 && VIB_NDT_SAMPLES <= 5, "Invalid window");
+BUILD_ASSERT(VIB_NDT_HYST_MM >= 0 && VIB_NDT_HYST_MM < 250, "Invalid hysteresis");
+BUILD_ASSERT(VIB_NDT_GUARD_PERCENT > 0 &&
+             VIB_NDT_GUARD_PERCENT <= VIB_NDT_EMA_PERCENT &&
+             VIB_NDT_EMA_PERCENT <= 100, "Invalid EMA weight");
 
 #define PRINT_DIAGNOSTICS             1 /* Set to 0 for less logging */
 #define DIAGNOSTIC_PERIOD_MS       1000
@@ -210,7 +229,7 @@ static bool dm_initialized;
 static uint32_t my_scanner_address_share;
 
 /* Minimum interval between ANY two DM requests to the same peer. */
-#define DM_PEER_MIN_GAP_MS 500
+#define DM_PEER_MIN_GAP_MS 100
 #endif
 
 
@@ -407,7 +426,7 @@ static struct parsed_advert parse_advert(struct net_buf_simple *buf)
  *   - An active scan exchanges SCAN_REQ / SCAN_RSP timing markers.
  *   - The scanner initiates NDT only with its SELECTED target.
  *   - The scanned device accepts a reflector slot for eligible peers.
- *   - NDT results are DIAGNOSTIC ONLY until they are calibrated.
+ *   - Only accepted results from the selected peer enter the motor filter.
  *   - NDT does not reuse or replace Bluetooth periodic sync.
  *
  * The Nordic DM module needs MPSL timeslots. Both radios must agree
@@ -440,10 +459,7 @@ static int dm_find_player_by_address(const bt_addr_le_t *address)
     return -1;
 }
 
-/* An NDT result is NOT automatically reliable enough for vibration.
- * Store it separately so the original RSSI thresholds remain valid.
- */
-#ifdef CONFIG_DM_MODULE
+/* Experimental calibration, all distances in millimetres. */
 #define NDT_CALIBRATION_SCALE_NUMERATOR 465
 #define NDT_CALIBRATION_SCALE_DENOMINATOR 1000
 #define NDT_CALIBRATION_OFFSET_MM 263
@@ -465,7 +481,94 @@ static int ndt_calibrate_distance_mm(int raw_distance_mm)
     }
     return (int)calibrated;
 }
-#endif
+
+static enum distance_level classify_ndt_mm(int mm);
+
+/* One window for the selected peer, protected by state_mutex. */
+static struct {
+    int mm[VIB_NDT_SAMPLES];
+    int64_t time_ms[VIB_NDT_SAMPLES];
+    unsigned next;
+    int64_t last_ms;
+    int median_mm;
+    int ema_mm;
+    bool guarded;
+    bool level_valid;
+} vib_window;
+
+static void vib_reset_ndt(void)
+{
+    memset(&vib_window, 0, sizeof(vib_window));
+}
+
+/* Called just after insertion, so at least one sample is always present. */
+static int vib_median_mm(int64_t now)
+{
+    int sorted[VIB_NDT_SAMPLES];
+    int n = 0;
+    for (int i = 0; i < VIB_NDT_SAMPLES; ++i) {
+        const int64_t age = now - vib_window.time_ms[i];
+        if (vib_window.mm[i] <= 0 || age < 0 || age > VIB_NDT_FRESH_MS) {
+            continue;
+        }
+        int j = n++;
+        while (j > 0 && sorted[j - 1] > vib_window.mm[i]) {
+            sorted[j] = sorted[j - 1];
+            --j;
+        }
+        sorted[j] = vib_window.mm[i];
+    }
+    return (sorted[(n - 1) / 2] + sorted[n / 2]) / 2;
+}
+
+static void vib_add_ndt(int peer_id, int raw_mm, int calibrated_mm, int64_t now)
+{
+    if (peer_id != selected_target_id || peer_id <= 0 || peer_id > NUM_WRISTBANDS ||
+        raw_mm <= 0 || raw_mm > 20000 || calibrated_mm <= 0 || calibrated_mm > 20000) {
+        return;
+    }
+    if (now < vib_window.last_ms) {
+        return; /* Ignore an out-of-order callback. */
+    }
+    if (now - vib_window.last_ms > VIB_NDT_FRESH_MS) {
+        vib_reset_ndt();
+    }
+    const unsigned i = vib_window.next;
+    vib_window.mm[i] = calibrated_mm;
+    vib_window.time_ms[i] = now;
+    vib_window.next = (i + 1U) % VIB_NDT_SAMPLES;
+    vib_window.last_ms = now;
+    const int median = vib_median_mm(now);
+    const int prev = vib_window.ema_mm;
+    vib_window.median_mm = median;
+    vib_window.guarded = false;
+
+    /* Take the first median and crossings of the stop boundary directly. */
+    if (prev <= 0 || prev >= VIB_NDT_STOP_MM || median >= VIB_NDT_STOP_MM) {
+        vib_window.ema_mm = median;
+        return;
+    }
+
+    /* A fresh legacy RSSI suggesting at least two levels closer softens
+     * outward changes only. Never veto an approach or blend dBm with mm. */
+    const struct rssi_filter *legacy = &wristbands[peer_id - 1].legacy;
+    if (VIBRATION_MODE == VIB_HYBRID && median > prev &&
+        now >= legacy->last_sample_ms &&
+        filter_is_fresh(legacy, now, VIB_RSSI_CHECK_MS)) {
+        const int near_level = (int)classify_rssi(filter_value(legacy));
+        vib_window.guarded = (int)classify_ndt_mm(median) >= near_level + 2;
+    }
+    const int weight = vib_window.guarded ? VIB_NDT_GUARD_PERCENT : VIB_NDT_EMA_PERCENT;
+    vib_window.ema_mm = (weight * median + (100 - weight) * prev + 50) / 100;
+}
+
+static int vib_filtered_ndt_mm(int64_t now)
+{
+    if (now - vib_window.last_ms > VIB_NDT_FRESH_MS) {
+        vib_reset_ndt();
+    }
+    return vib_window.ema_mm > 0 ? vib_window.ema_mm : -1;
+}
 
 static void dm_data_ready(struct dm_result *result)
 {
@@ -509,6 +612,7 @@ static void dm_data_ready(struct dm_result *result)
             peer->dm_last_quality = result->quality;
             peer->last_dm_result_ms = now;
             peer->dm_success_count++;
+            vib_add_ndt(id, distance_mm, peer->dm_calibrated_distance_mm, now);
         } else {
             peer->dm_failure_count++;
         }
@@ -800,14 +904,56 @@ static void select_nearest_legacy_target(int64_t now)
 
 /* ================================================================
  * 13. UPDATE PROXIMITY AND VIBRATION LEVEL
- *     Use fresh periodic RSSI for the currently selected target.
- *     Otherwise fall back to the same target's legacy RSSI.
- *     Do NOT allow periodic RSSI to influence which target is chosen.
+ *     RSSI still selects the target. An accepted distance >= 3 m
+ *     means motor off, even in hybrid mode. Only missing data falls back.
  * ================================================================ */
+static const int vib_limits_mm[] = {500, 1000, 1500, 2000, VIB_NDT_STOP_MM};
+BUILD_ASSERT(sizeof(vib_limits_mm) / sizeof(vib_limits_mm[0]) == NO_SIGNAL,
+             "Each active level needs an upper bound");
+
+static enum distance_level classify_ndt_mm(int mm)
+{
+    if (mm <= 0) return NO_SIGNAL;
+    for (int i = 0; i < NO_SIGNAL; ++i) {
+        if (mm < vib_limits_mm[i]) return (enum distance_level)i;
+    }
+    return NO_SIGNAL;
+}
+
+#ifdef CONFIG_DM_MODULE
+/* Start with nominal limits on acquisition. On subsequent evaluations,
+ * cross each boundary independently, including multi-level jumps. */
+static enum distance_level vib_level_ndt(int mm)
+{
+    if (mm <= 0 || mm >= VIB_NDT_STOP_MM) return NO_SIGNAL;
+    if (!vib_window.level_valid) return classify_ndt_mm(mm);
+
+    int level = (int)current_level;
+    while (level > 0 && mm < vib_limits_mm[level - 1] - VIB_NDT_HYST_MM) {
+        --level;
+    }
+    while (level < VERY_FAR && mm >= vib_limits_mm[level] + VIB_NDT_HYST_MM) {
+        ++level;
+    }
+    return (enum distance_level)level;
+}
+#endif
+
+static const char *vibration_mode_name(void)
+{
+    if (VIBRATION_MODE == VIB_RSSI_ONLY) return "RSSI_ONLY";
+    if (VIBRATION_MODE == VIB_NDT_ONLY) return "NDT_ONLY";
+    return "HYBRID";
+}
+
 static void update_proximity(int64_t now)
 {
     int target_id;
     int rssi = -128;
+    int ndt_mm = -1;
+    int median_mm = -1;
+    int rssi_guard = 0;
+    const char *source = "NONE";
     bool use_periodic = false;
     enum distance_level new_level = NO_SIGNAL;
     uint32_t legacy_count = 0;
@@ -815,8 +961,23 @@ static void update_proximity(int64_t now)
     bool sync_state_for_print = false;
 
     k_mutex_lock(&state_mutex, K_FOREVER);
+    const int previous_id = selected_target_id;
     select_nearest_legacy_target(now);
     target_id = selected_target_id;
+#ifdef CONFIG_DM_MODULE
+    if (previous_id != target_id) {
+        vib_reset_ndt();
+    }
+    if (target_id > 0) {
+        ndt_mm = vib_filtered_ndt_mm(now);
+        if (ndt_mm > 0) {
+            median_mm = vib_window.median_mm;
+            rssi_guard = vib_window.guarded ? 1 : 0;
+        }
+    }
+#else
+    (void)previous_id;
+#endif
     if (target_id > 0) {
         const struct wristband_state *peer = &wristbands[target_id - 1];
         const bool periodic_ready = (active_sync != NULL &&
@@ -832,7 +993,16 @@ static void update_proximity(int64_t now)
         legacy_count = peer->legacy.received;
         periodic_count = peer->periodic.received;
     }
-    if (rssi != -128) {
+    if (VIBRATION_MODE != VIB_RSSI_ONLY && ndt_mm > 0) {
+        source = "NDT";
+#ifdef CONFIG_DM_MODULE
+        new_level = vib_level_ndt(ndt_mm);
+        vib_window.level_valid = true;
+#else
+        new_level = classify_ndt_mm(ndt_mm);
+#endif
+    } else if (VIBRATION_MODE != VIB_NDT_ONLY && rssi != -128) {
+        source = "RSSI";
         new_level = classify_rssi(rssi);
     }
     current_level = new_level;
@@ -843,13 +1013,16 @@ static void update_proximity(int64_t now)
     if (now - last_diagnostic_ms >= DIAGNOSTIC_PERIOD_MS) {
         last_diagnostic_ms = now;
         if (target_id > 0) {
-            printk("TARGET Player%d | %s RSSI=%d dBm | %s | "
-                   "legacy=%u periodic=%u | sync=%d\n",
-                   target_id, use_periodic ? "PERIODIC" : "LEGACY",
-                   rssi, level_name(new_level), legacy_count,
-                   periodic_count, sync_state_for_print ? 1 : 0);
+            printk("TARGET Player%d | %s RSSI=%d dBm | mode=%s | "
+                   "vib_source=%s | ndt_filtered_mm=%d | level=%s | "
+                   "legacy=%u periodic=%u | sync=%d | "
+                   "ndt_median_mm=%d | rssi_guard=%d\n",
+                   target_id, use_periodic ? "PERIODIC" : "LEGACY", rssi,
+                   vibration_mode_name(), source, ndt_mm, level_name(new_level),
+                   legacy_count, periodic_count, sync_state_for_print ? 1 : 0,
+                   median_mm, rssi_guard);
         } else {
-            printk("NO WRISTBAND DETECTED | NO_SIGNAL\n");
+            printk("NO WRISTBAND DETECTED | vib_source=NONE | level=NO_SIGNAL\n");
         }
     }
 #endif
@@ -954,7 +1127,7 @@ static void manage_periodic_sync(int64_t now)
 
 /* ================================================================
  * 15. ORIGINAL VIBRATION PATTERNS - UNCHANGED DURATIONS
- *     The motor cycle is NOT restarted when the RSSI level changes.
+ *     The motor cycle is NOT restarted when the level changes.
  * ================================================================ */
 static void motor_set(bool on)
 {
@@ -1103,7 +1276,7 @@ int main(void)
     snprintf(my_device_name, sizeof(my_device_name), "Player%d", MY_WRISTBAND_ID);
     printk("Assistive Wristband V4 | %s | Person%d | total=%d\n",
            my_device_name, get_person_id(MY_WRISTBAND_ID), NUM_WRISTBANDS);
-    printk("Legacy ranks peers, periodic measures one chosen peer.\n");
+    printk("Legacy RSSI selects target | vibration mode=%s\n", vibration_mode_name());
 
 #ifdef CONFIG_DM_MODULE
     /* As in Nordic's sample: initialize the DM timeslot subsystem first. */
@@ -1113,7 +1286,7 @@ int main(void)
     err = dm_init(&dm_params);
     if (err == 0) {
         dm_initialized = true;
-        printk("NDT module initialized (diagnostics only)\n");
+        printk("NDT module initialized\n");
     } else {
         printk("WARNING: NDT init failed (%d); RSSI remains available\n", err);
     }
@@ -1178,8 +1351,11 @@ int main(void)
     }
     printk("Scanning: 100 ms interval / 80 ms window (80%%)\n");
 #ifdef CONFIG_DM_MODULE
-    printk("NDT: %s | source=SCAN_REQ/SCAN_RSP | distance diagnostics only\n",
-           dm_initialized ? "enabled" : "disabled");
+    printk("NDT: %s | source=SCAN_REQ/SCAN_RSP | gap_ms=%d | window=%d | "
+           "ema_pct=%d | guard_pct=%d | hyst_mm=%d\n",
+           dm_initialized ? "enabled" : "disabled", DM_PEER_MIN_GAP_MS,
+           VIB_NDT_SAMPLES, VIB_NDT_EMA_PERCENT, VIB_NDT_GUARD_PERCENT,
+           VIB_NDT_HYST_MM);
 #endif
 
     last_sync_action_ms = k_uptime_get() - SYNC_RETRY_COOLDOWN_MS;
