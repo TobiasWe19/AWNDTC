@@ -459,38 +459,16 @@ static int dm_find_player_by_address(const bt_addr_le_t *address)
     return -1;
 }
 
-/* Experimental calibration, all distances in millimetres. */
-#define NDT_CALIBRATION_SCALE_NUMERATOR 465
-#define NDT_CALIBRATION_SCALE_DENOMINATOR 1000
-#define NDT_CALIBRATION_OFFSET_MM 263
-
-static int ndt_calibrate_distance_mm(int raw_distance_mm)
-{
-    if (raw_distance_mm < 0) {
-        return -1;
-    }
-
-    int64_t calibrated = ((int64_t)raw_distance_mm *
-                           NDT_CALIBRATION_SCALE_NUMERATOR /
-                           NDT_CALIBRATION_SCALE_DENOMINATOR) +
-                         NDT_CALIBRATION_OFFSET_MM;
-    if (calibrated < 0) {
-        calibrated = 0;
-    } else if (calibrated > 20000) {
-        calibrated = 20000;
-    }
-    return (int)calibrated;
-}
-
 static enum distance_level classify_ndt_mm(int mm);
 
 /* One window for the selected peer, protected by state_mutex. */
 static struct {
-    int mm[VIB_NDT_SAMPLES];
+    int best_mm[VIB_NDT_SAMPLES];
+    int hp_mm[VIB_NDT_SAMPLES];
     int64_t time_ms[VIB_NDT_SAMPLES];
     unsigned next;
     int64_t last_ms;
-    int median_mm;
+    int median_mm;  /* Raw Best median for diagnostics, before the 4 m cap. */
     int ema_mm;
     bool guarded;
     bool level_valid;
@@ -501,65 +479,96 @@ static void vib_reset_ndt(void)
     memset(&vib_window, 0, sizeof(vib_window));
 }
 
-/* Called just after insertion, so at least one sample is always present. */
-static int vib_median_mm(int64_t now)
+/* Sort a local copy. Preserve half millimetres for even sample counts. */
+static float ndt_median_mm(int *values, int count)
 {
-    int sorted[VIB_NDT_SAMPLES];
-    int n = 0;
-    for (int i = 0; i < VIB_NDT_SAMPLES; ++i) {
-        const int64_t age = now - vib_window.time_ms[i];
-        if (vib_window.mm[i] <= 0 || age < 0 || age > VIB_NDT_FRESH_MS) {
-            continue;
-        }
-        int j = n++;
-        while (j > 0 && sorted[j - 1] > vib_window.mm[i]) {
-            sorted[j] = sorted[j - 1];
+    for (int i = 1; i < count; ++i) {
+        const int value = values[i];
+        int j = i;
+        while (j > 0 && values[j - 1] > value) {
+            values[j] = values[j - 1];
             --j;
         }
-        sorted[j] = vib_window.mm[i];
+        values[j] = value;
     }
-    return (sorted[(n - 1) / 2] + sorted[n / 2]) / 2;
+    return 0.5f * (values[(count - 1) / 2] + values[count / 2]);
 }
 
-static void vib_add_ndt(int peer_id, int raw_mm, int calibrated_mm, int64_t now)
+/* Static fit, series 4-9 (2026-12-16). Inputs and output in mm, RSSI in dBm.
+ * Compute the two medians over the same recent Best results, then cap them.
+ * Called under state_mutex. A missing HP reading does not discard Best. */
+static int ndt_calibrate_distance_mm(int64_t now, int rssi_dbm)
+{
+    int best[VIB_NDT_SAMPLES], hp[VIB_NDT_SAMPLES];
+    int nb = 0, nh = 0;
+    for (int i = 0; i < VIB_NDT_SAMPLES; ++i) {
+        const int64_t age = now - vib_window.time_ms[i];
+        if (vib_window.best_mm[i] <= 0 || age < 0 || age > VIB_NDT_FRESH_MS) {
+            continue;
+        }
+        best[nb++] = vib_window.best_mm[i];
+        if (vib_window.hp_mm[i] >= 0 && vib_window.hp_mm[i] <= 20000) {
+            hp[nh++] = vib_window.hp_mm[i];
+        }
+    }
+    if (nb == 0) {
+        return -1;
+    }
+
+    const float best_median = ndt_median_mm(best, nb);
+    const float hp_median = nh ? ndt_median_mm(hp, nh) : best_median;
+    vib_window.median_mm = (int)(best_median + 0.5f);
+    const float b = best_median > 4000.0f ? 4000.0f : best_median;
+    const float h = hp_median > 4000.0f ? 4000.0f : hp_median;
+    float mm;
+    if (rssi_dbm > -128 && rssi_dbm <= 0) {
+        const float weak = rssi_dbm < -60 ? (float)(-rssi_dbm - 60) : 0.0f;
+        mm = 0.22416405f * b + 0.47055716f * h + 68.56665f * weak - 99.25216f;
+    } else {
+        /* Separate fit for missing or stale legacy RSSI. */
+        mm = 0.33208345f * b + 0.57803301f * h - 106.18986f;
+    }
+    return mm < 1.0f ? 1 : (int)(mm + 0.5f);
+}
+
+/* Return the calibrated distance before the motor EMA, or -1 if ignored. */
+static int vib_add_ndt(int peer_id, int raw_mm, int hp_mm, int64_t now, int rssi_dbm)
 {
     if (peer_id != selected_target_id || peer_id <= 0 || peer_id > NUM_WRISTBANDS ||
-        raw_mm <= 0 || raw_mm > 20000 || calibrated_mm <= 0 || calibrated_mm > 20000) {
-        return;
-    }
-    if (now < vib_window.last_ms) {
-        return; /* Ignore an out-of-order callback. */
+        raw_mm <= 0 || raw_mm > 20000 || now < vib_window.last_ms) {
+        return -1;
     }
     if (now - vib_window.last_ms > VIB_NDT_FRESH_MS) {
         vib_reset_ndt();
     }
     const unsigned i = vib_window.next;
-    vib_window.mm[i] = calibrated_mm;
+    vib_window.best_mm[i] = raw_mm;
+    vib_window.hp_mm[i] = hp_mm;
     vib_window.time_ms[i] = now;
     vib_window.next = (i + 1U) % VIB_NDT_SAMPLES;
     vib_window.last_ms = now;
-    const int median = vib_median_mm(now);
+    const int calibrated = ndt_calibrate_distance_mm(now, rssi_dbm);
     const int prev = vib_window.ema_mm;
-    vib_window.median_mm = median;
     vib_window.guarded = false;
 
-    /* Take the first median and crossings of the stop boundary directly. */
-    if (prev <= 0 || prev >= VIB_NDT_STOP_MM || median >= VIB_NDT_STOP_MM) {
-        vib_window.ema_mm = median;
-        return;
+    /* Take the first estimate and crossings of the stop boundary directly. */
+    if (prev <= 0 || prev >= VIB_NDT_STOP_MM || calibrated >= VIB_NDT_STOP_MM) {
+        vib_window.ema_mm = calibrated;
+        return calibrated;
     }
 
     /* A fresh legacy RSSI suggesting at least two levels closer softens
-     * outward changes only. Never veto an approach or blend dBm with mm. */
+     * outward changes only. The guard has a shorter timeout than the fit. */
     const struct rssi_filter *legacy = &wristbands[peer_id - 1].legacy;
-    if (VIBRATION_MODE == VIB_HYBRID && median > prev &&
-        now >= legacy->last_sample_ms &&
+    if (VIBRATION_MODE == VIB_HYBRID && calibrated > prev &&
+        rssi_dbm > -128 && rssi_dbm <= 0 &&
         filter_is_fresh(legacy, now, VIB_RSSI_CHECK_MS)) {
-        const int near_level = (int)classify_rssi(filter_value(legacy));
-        vib_window.guarded = (int)classify_ndt_mm(median) >= near_level + 2;
+        const int near_level = (int)classify_rssi(rssi_dbm);
+        vib_window.guarded = (int)classify_ndt_mm(calibrated) >= near_level + 2;
     }
     const int weight = vib_window.guarded ? VIB_NDT_GUARD_PERCENT : VIB_NDT_EMA_PERCENT;
-    vib_window.ema_mm = (weight * median + (100 - weight) * prev + 50) / 100;
+    vib_window.ema_mm = (weight * calibrated + (100 - weight) * prev + 50) / 100;
+    return calibrated;
 }
 
 static int vib_filtered_ndt_mm(int64_t now)
@@ -570,13 +579,23 @@ static int vib_filtered_ndt_mm(int64_t now)
     return vib_window.ema_mm > 0 ? vib_window.ema_mm : -1;
 }
 
+/* All MCPD estimates are in metres. Apply the same 0..20 m check
+ * before rounding to millimetres. Reject NaN and infinities as well. */
+static int ndt_estimate_mm(float metres)
+{
+    if (metres >= 0.0f && metres <= 20.0f) {
+        return (int)(metres * 1000.0f + 0.5f);
+    }
+    return -1;
+}
+
 static void dm_data_ready(struct dm_result *result)
 {
     int id;
     int distance_mm = -1;
-#ifdef CONFIG_DM_HIGH_PRECISION_CALC
-    int high_precision_mm = -1;
-#endif
+    int hp_mm = -1;
+    int calibrated_mm = -1;
+    int cal_rssi = -128;
     const int64_t now = k_uptime_get();
     if (result == NULL) {
         return;
@@ -584,21 +603,9 @@ static void dm_data_ready(struct dm_result *result)
     if (result->status && result->ranging_mode == DM_RANGING_MODE_MCPD &&
         result->quality != DM_QUALITY_DO_NOT_USE &&
         result->quality != DM_QUALITY_CRC_FAIL) {
-        const float metres = result->dist_estimates.mcpd.best;
-        /* Range check avoids overflow from invalid/uninitialized values.
-         * This is only a plausibility limit for debug output.
-         */
-        if (metres >= 0.0f && metres <= 20.0f) {
-            distance_mm = (int)(metres * 1000.0f + 0.5f);
-        }
+        distance_mm = ndt_estimate_mm(result->dist_estimates.mcpd.best);
 #ifdef CONFIG_DM_HIGH_PRECISION_CALC
-        const float high_precision_metres =
-            result->dist_estimates.mcpd.high_precision;
-        if (high_precision_metres >= 0.0f &&
-            high_precision_metres <= 20.0f) {
-            high_precision_mm =
-                (int)(high_precision_metres * 1000.0f + 0.5f);
-        }
+        hp_mm = ndt_estimate_mm(result->dist_estimates.mcpd.high_precision);
 #endif
     }
     k_mutex_lock(&state_mutex, K_FOREVER);
@@ -607,31 +614,32 @@ static void dm_data_ready(struct dm_result *result)
         struct wristband_state *peer = &wristbands[id - 1];
         if (distance_mm >= 0) {
             peer->dm_distance_mm = distance_mm;
-            peer->dm_calibrated_distance_mm =
-                ndt_calibrate_distance_mm(distance_mm);
+            if (now >= peer->legacy.last_sample_ms &&
+                filter_is_fresh(&peer->legacy, now, WRISTBAND_TIMEOUT_MS)) {
+                cal_rssi = filter_value(&peer->legacy);
+            }
+            calibrated_mm = vib_add_ndt(id, distance_mm, hp_mm, now, cal_rssi);
+            peer->dm_calibrated_distance_mm = calibrated_mm;
             peer->dm_last_quality = result->quality;
             peer->last_dm_result_ms = now;
             peer->dm_success_count++;
-            vib_add_ndt(id, distance_mm, peer->dm_calibrated_distance_mm, now);
         } else {
             peer->dm_failure_count++;
         }
     }
     k_mutex_unlock(&state_mutex);
-    /* No float printk needed: report distance in millimetres. */
+    /* Log the very same estimate passed to the motor filter. */
     if (id > 0 && distance_mm >= 0) {
-        int calibrated_mm =
-            ndt_calibrate_distance_mm(distance_mm);
+        printk("NDT Player%d | distance=%d mm | calibrated=%d mm | "
 #ifdef CONFIG_DM_HIGH_PRECISION_CALC
-        printk("NDT Player%d | distance=%d mm | calibrated=%d mm | "
-               "high_precision=%d mm | quality=%d (experimental calibration)\n",
-               id, distance_mm, calibrated_mm, high_precision_mm,
-               (int)result->quality);
-#else
-        printk("NDT Player%d | distance=%d mm | calibrated=%d mm | "
-               "quality=%d (experimental calibration)\n",
-               id, distance_mm, calibrated_mm, (int)result->quality);
+               "high_precision=%d mm | "
 #endif
+               "cal_rssi=%d dBm | quality=%d (experimental calibration)\n",
+               id, distance_mm, calibrated_mm,
+#ifdef CONFIG_DM_HIGH_PRECISION_CALC
+               hp_mm,
+#endif
+               cal_rssi, (int)result->quality);
     }
 }
 
@@ -1352,7 +1360,7 @@ int main(void)
     printk("Scanning: 100 ms interval / 80 ms window (80%%)\n");
 #ifdef CONFIG_DM_MODULE
     printk("NDT: %s | source=SCAN_REQ/SCAN_RSP | gap_ms=%d | window=%d | "
-           "ema_pct=%d | guard_pct=%d | hyst_mm=%d\n",
+           "cal=Best+HP+RSSI | ema_pct=%d | guard_pct=%d | hyst_mm=%d\n",
            dm_initialized ? "enabled" : "disabled", DM_PEER_MIN_GAP_MS,
            VIB_NDT_SAMPLES, VIB_NDT_EMA_PERCENT, VIB_NDT_GUARD_PERCENT,
            VIB_NDT_HYST_MM);
